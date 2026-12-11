@@ -2,19 +2,49 @@
   "updated_at": "2026-12-11",
   "deals": [
     {
-      "id": "sample-1",
-      "provider": "SampleHost",
-      "title": "1GB NVMe Budget VPS (Waiting for Muse Sync)",
-      "price_usd": 12.99,
-      "billing_cycle": "Yearly",
+      "id": "inet-ws-kvm-vps-1-monthly",
+      "provider": "INET.WS",
+      "title": "KVM VPS-1 Monthly",
+      "price_usd": 3.00,
+      "billing_cycle": "Monthly",
       "cpu": "1 vCPU",
-      "ram": "1 GB",
-      "storage": "20 GB NVMe",
-      "bandwidth": "1 TB",
-      "location": "Los Angeles, US",
-      "promo_code": "N/A",
-      "deal_url": "https://lowendbox.com/",
-      "source_date": "2026-12-11"
+      "ram": "2 GB ECC",
+      "storage": "30 GB",
+      "bandwidth": "10 TB / 20 TB monthly traffic, 500 Mbit/s",
+      "location": "14 locations in USA, CA and EU",
+      "promo_code": "LL7X516MK2",
+      "deal_url": "https://inet.ws/cart",
+      "source_date": "2026-12-10"
+    },
+    {
+      "id": "enderhost-ny-budget-kvm-4gb-monthly",
+      "provider": "EnderHost",
+      "title": "NY Budget KVM VPS 4GB Monthly",
+      "price_usd": 3.84,
+      "billing_cycle": "Monthly",
+      "cpu": "2 vCores, Dual Intel Xeon E5-2699 v4",
+      "ram": "4 GB",
+      "storage": "80 GB NVMe",
+      "bandwidth": "2 TB",
+      "location": "Buffalo, New York, USA",
+      "promo_code": "LETSPECIAL96",
+      "deal_url": "https://enderhost.co/vps",
+      "source_date": "2026-12-10"
+    },
+    {
+      "id": "enderhost-ny-budget-kvm-4gb-yearly",
+      "provider": "EnderHost",
+      "title": "NY Budget KVM VPS 4GB Yearly",
+      "price_usd": 30.60,
+      "billing_cycle": "Yearly",
+      "cpu": "2 vCores, Dual Intel Xeon E5-2699 v4",
+      "ram": "4 GB",
+      "storage": "80 GB NVMe",
+      "bandwidth": "2 TB",
+      "location": "Buffalo, New York, USA",
+      "promo_code": "BFSpecial75",
+      "deal_url": "https://enderhost.co/vps",
+      "source_date": "2026-12-10"
     }
   ]
 }
