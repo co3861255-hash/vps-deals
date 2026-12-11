@@ -1,0 +1,20 @@
+{
+  "updated_at": "2026-12-11",
+  "deals": [
+    {
+      "id": "sample-1",
+      "provider": "SampleHost",
+      "title": "1GB NVMe Budget VPS (Waiting for Muse Sync)",
+      "price_usd": 12.99,
+      "billing_cycle": "Yearly",
+      "cpu": "1 vCPU",
+      "ram": "1 GB",
+      "storage": "20 GB NVMe",
+      "bandwidth": "1 TB",
+      "location": "Los Angeles, US",
+      "promo_code": "N/A",
+      "deal_url": "https://lowendbox.com/",
+      "source_date": "2026-12-11"
+    }
+  ]
+}
