@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budget VPS Deals — Daily Cheap VPS & Server Tracker</title>
+  <meta name="description" content="Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <div>
+        <h1 class="text-xl font-bold tracking-tight text-slate-900">Budget VPS Deals</h1>
+        <p class="text-xs text-slate-500">Daily tracked low-cost VPS & server promotions worldwide</p>
+      </div>
+      <div class="text-xs text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full self-start sm:self-auto">
+        Last updated: <span id="updatedAt" class="font-medium text-slate-700">Loading...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 py-6 flex-1">
+    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm mb-6 flex flex-col md:flex-row gap-3 items-stretch md:items-center">
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search provider, location (e.g. US, Germany, NVMe)..."
+        class="flex-1 px-3.5 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <div class="flex gap-2">
+        <select id="cycleFilter" class="px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="ALL">All Cycles</option>
+          <option value="Yearly">Yearly</option>
+          <option value="Monthly">Monthly</option>
+        </select>
+        <select id="sortSelect" class="px-3 py-2 text-sm border border-slate-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="newest">Newest First</option>
+          <option value="price_asc">Lowest Price</option>
+          <option value="price_desc">Highest Price</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="statusText" class="text-sm text-slate-500 mb-4">Loading deals...</div>
+    <div id="dealsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-6xl mx-auto px-4 py-5 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+      <span>Prices and availability are subject to provider changes.</span>
+      <span>Disclosure: Some outbound links may be affiliate links.</span>
+    </div>
+  </footer>
+
+  <script>
+    let allDeals = [];
+
+    function escapeHtml(str) {
+      return String(str ?? 'N/A')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function copyCode(code, btn) {
+      navigator.clipboard.writeText(code).then(() => {
+        const old = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => (btn.textContent = old), 1500);
+      });
+    }
+
+    function renderDeals() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const cycle = document.getElementById('cycleFilter').value;
+      const sort = document.getElementById('sortSelect').value;
+
+      let list = allDeals.filter(d => {
+        if (cycle !== 'ALL' && (d.billing_cycle || '').toLowerCase() !== cycle.toLowerCase()) return false;
+        if (!q) return true;
+        const hay = `${d.provider} ${d.title} ${d.location} ${d.cpu} ${d.ram} ${d.storage}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (sort === 'price_asc') list.sort((a, b) => (a.price_usd || 9999) - (b.price_usd || 9999));
+      else if (sort === 'price_desc') list.sort((a, b) => (b.price_usd || 0) - (a.price_usd || 0));
+      else list.sort((a, b) => String(b.source_date || '').localeCompare(String(a.source_date || '')));
+
+      document.getElementById('statusText').textContent = `Showing ${list.length} active deal${list.length === 1 ? '' : 's'}`;
+      const grid = document.getElementById('dealsGrid');
+
+      if (!list.length) {
+        grid.innerHTML = '<div class="col-span-full text-center py-12 text-slate-400 bg-white rounded-xl border border-slate-200">No matching deals found.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(d => {
+        const hasPromo = d.promo_code && d.promo_code !== 'N/A';
+        const price = typeof d.price_usd === 'number' ? `$${d.price_usd.toFixed(2)}` : `$${escapeHtml(d.price_usd)}`;
+        return `
+          <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-semibold uppercase tracking-wide text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-md">${escapeHtml(d.provider)}</span>
+                <span class="text-xs text-slate-400">${escapeHtml(d.source_date)}</span>
+              </div>
+              <h2 class="font-semibold text-slate-900 text-base leading-snug mb-3">${escapeHtml(d.title)}</h2>
+              <div class="flex items-baseline gap-1.5 mb-4">
+                <span class="text-2xl font-bold text-slate-900">${price}</span>
+                <span class="text-xs text-slate-500">/ ${escapeHtml(d.billing_cycle)}</span>
+              </div>
+              <dl class="grid grid-cols-2 gap-y-2 gap-x-3 text-xs text-slate-600 border-t border-slate-100 pt-3 mb-4">
+                <div><dt class="text-slate-400">CPU</dt><dd class="font-medium text-slate-800">${escapeHtml(d.cpu)}</dd></div>
+                <div><dt class="text-slate-400">RAM</dt><dd class="font-medium text-slate-800">${escapeHtml(d.ram)}</dd></div>
+                <div><dt class="text-slate-400">Storage</dt><dd class="font-medium text-slate-800">${escapeHtml(d.storage)}</dd></div>
+                <div><dt class="text-slate-400">Bandwidth</dt><dd class="font-medium text-slate-800">${escapeHtml(d.bandwidth)}</dd></div>
+                <div class="col-span-2"><dt class="text-slate-400">Location</dt><dd class="font-medium text-slate-800">${escapeHtml(d.location)}</dd></div>
+              </dl>
+            </div>
+            <div class="space-y-2">
+              ${hasPromo ? `
+                <div class="flex items-center justify-between bg-amber-50 border border-amber-200 rounded-lg px-3 py-1.5 text-xs">
+                  <span class="text-amber-800">Code: <strong class="font-mono">${escapeHtml(d.promo_code)}</strong></span>
+                  <button onclick="copyCode('${escapeHtml(d.promo_code)}', this)" class="text-amber-700 hover:underline font-medium">Copy</button>
+                </div>
+              ` : ''}
+              <a href="${escapeHtml(d.deal_url)}" target="_blank" rel="noopener noreferrer sponsored"
+                 class="block w-full text-center bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium py-2.5 rounded-lg transition">
+                View Deal →
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function loadDeals() {
+      try {
+        const res = await fetch('./data/deals.json?t=' + Date.now());
+        if (!res.ok) throw new Error('Failed to load deals.json');
+        const data = await res.json();
+        document.getElementById('updatedAt').textContent = data.updated_at || 'Today';
+        allDeals = Array.isArray(data.deals) ? data.deals : [];
+        renderDeals();
+      } catch (err) {
+        document.getElementById('statusText').textContent = 'Unable to load deals right now.';
+      }
+    }
+
+    document.getElementById('searchInput').addEventListener('input', renderDeals);
+    document.getElementById('cycleFilter').addEventListener('change', renderDeals);
+    document.getElementById('sortSelect').addEventListener('change', renderDeals);
+    loadDeals();
+  </script>
+</body>
+</html>
