@@ -19,6 +19,9 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rg
 .logo small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
 .updated{font-size:12.5px;color:var(--muted);border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:999px;white-space:nowrap}
 .updated b{color:var(--teal);font-weight:650}
+.lang-btn{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:650;cursor:pointer}
+.lang-btn:hover{border-color:var(--teal2);color:var(--teal)}
+.nav-right{display:flex;gap:10px;align-items:center}
 .hero{padding:56px 0 30px;text-align:center}
 .hero .eyebrow{color:var(--teal);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
 .hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:800;margin:14px auto 14px;max-width:760px}
@@ -67,34 +70,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 </head>
 <body>
 <header><div class="wrap nav">
-<div class="logo"><span class="logo-mark">▸</span><span>Budget VPS Deals<small>Daily cheap VPS &amp; server tracker</small></span></div>
-<div class="updated">Updated <b id="updatedAt">2026-12-13</b></div>
+<div class="logo"><span class="logo-mark">▸</span><span>Budget VPS Deals<small data-i18n="tagline">Daily cheap VPS &amp; server tracker</small></span></div>
+<div class="nav-right"><div class="updated"><span data-i18n="updated">Updated</span> <b id="updatedAt">2026-12-13</b></div><button type="button" class="lang-btn" id="langBtn" aria-label="Switch language">中文</button></div>
 </div></header>
 <main class="wrap">
 <section class="hero">
-<div class="eyebrow">Hand-picked · Updated daily</div>
-<h1>Serious servers.<br><span class="grad">Silly-low prices.</span></h1>
-<p>Every deal below is under $5/month or $35/year, collected daily from LowEndBox and LowEndTalk. Search, filter, and grab one before it sells out.</p>
+<div class="eyebrow" data-i18n="eyebrow">Hand-picked · Updated daily</div>
+<h1><span data-i18n="h1a">Serious servers.</span><br><span class="grad" data-i18n="h1b">Silly-low prices.</span></h1>
+<p data-i18n="heroP">Every deal below is under $5/month or $35/year, collected daily from LowEndBox and LowEndTalk. Search, filter, and grab one before it sells out.</p>
 <div class="stats">
-<div class="stat"><b id="statDeals">29</b><span>Active deals</span></div>
-<div class="stat"><b id="statProviders">19</b><span>Providers</span></div>
-<div class="stat"><b id="statLowest">$0.91/mo</b><span>Lowest entry</span></div>
+<div class="stat"><b id="statDeals">29</b><span data-i18n="statDeals">Active deals</span></div>
+<div class="stat"><b id="statProviders">19</b><span data-i18n="statProviders">Providers</span></div>
+<div class="stat"><b id="statLowest">$0.91/mo</b><span data-i18n="statLowest">Lowest entry</span></div>
 </div>
 </section>
 <div class="toolbar">
 <div class="controls">
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8fa3bd" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="searchInput" type="text" placeholder="Search provider, location, NVMe, RAM…" autocomplete="off" /></label>
-<select id="cycleFilter" aria-label="Billing cycle"><option value="ALL">All cycles</option><option value="Yearly">Yearly</option><option value="Monthly">Monthly</option></select>
-<select id="sortSelect" aria-label="Sort deals"><option value="newest">Newest first</option><option value="price_asc">Lowest price</option><option value="price_desc">Highest price</option><option value="permo_asc">Lowest $/month</option></select>
+<select id="cycleFilter" aria-label="Billing cycle"><option value="ALL" data-i18n="allCycles">All cycles</option><option value="Yearly" data-i18n="yearly">Yearly</option><option value="Monthly" data-i18n="monthly">Monthly</option></select>
+<select id="sortSelect" aria-label="Sort deals"><option value="newest" data-i18n="newest">Newest first</option><option value="price_asc" data-i18n="priceAsc">Lowest price</option><option value="price_desc" data-i18n="priceDesc">Highest price</option><option value="permo_asc" data-i18n="permoAsc">Lowest $/month</option></select>
 </div>
 <div class="chips" id="chips">
-<button type="button" class="chip" data-q="">All</button>
+<button type="button" class="chip" data-q="" data-i18n="all">All</button>
 <button type="button" class="chip" data-q="nvme">NVMe</button>
 <button type="button" class="chip" data-q="ryzen">Ryzen</button>
-<button type="button" class="chip" data-q="us">United States</button>
-<button type="button" class="chip" data-q="germany">Germany</button>
-<button type="button" class="chip" data-q="netherlands">Netherlands</button>
-<button type="button" class="chip" data-max="15">Under $15/year</button>
+<button type="button" class="chip" data-q="us" data-i18n="us">United States</button>
+<button type="button" class="chip" data-q="germany" data-i18n="germany">Germany</button>
+<button type="button" class="chip" data-q="netherlands" data-i18n="netherlands">Netherlands</button>
+<button type="button" class="chip" data-max="15" data-i18n="under15">Under $15/year</button>
 </div>
 </div>
 <div id="statusText">Showing 29 active deals</div>
@@ -111,7 +114,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Buffalo or New York, US</dd></div>
 </dl>
 
-<a class="cta" href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
@@ -125,7 +128,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
 </dl>
 
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
@@ -139,7 +142,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
 </dl>
 
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
@@ -153,7 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
 </dl>
 
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
@@ -167,7 +170,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
 </dl>
 
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Antihost</span><time>2026-12-11</time></div>
@@ -180,8 +183,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>1 Gbps port, unlimited traffic</dd></div>
 <div class="wide"><dt>Location</dt><dd>Netherlands</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>1XXXS20LET</strong></span><button type="button" onclick="copyCode('1XXXS20LET',this)">Copy</button></div>
-<a class="cta" href="https://antihost.com/lowendtalk-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>1XXXS20LET</strong></span><button type="button" onclick="copyCode('1XXXS20LET',this)">${T().copy}</button></div>
+<a class="cta" href="https://antihost.com/lowendtalk-vps/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">INET.WS</span><time>2026-12-10</time></div>
@@ -194,8 +197,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>10 TB / 20 TB monthly traffic, 500 Mbit/s</dd></div>
 <div class="wide"><dt>Location</dt><dd>14 locations in USA, CA and EU</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>LL7X516MK2</strong></span><button type="button" onclick="copyCode('LL7X516MK2',this)">Copy</button></div>
-<a class="cta" href="https://inet.ws/cart" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>LL7X516MK2</strong></span><button type="button" onclick="copyCode('LL7X516MK2',this)">${T().copy}</button></div>
+<a class="cta" href="https://inet.ws/cart" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
@@ -208,8 +211,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>2 TB</dd></div>
 <div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">${T().copy}</button></div>
+<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
@@ -222,8 +225,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>2 TB</dd></div>
 <div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">${T().copy}</button></div>
+<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Fourplex</span><time>2026-12-08</time></div>
@@ -236,8 +239,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>Unmetered</dd></div>
 <div class="wide"><dt>Location</dt><dd>NYC</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>CODE_C4a</strong></span><button type="button" onclick="copyCode('CODE_C4a',this)">Copy</button></div>
-<a class="cta" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>CODE_C4a</strong></span><button type="button" onclick="copyCode('CODE_C4a',this)">${T().copy}</button></div>
+<a class="cta" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">RackNerd</span><time>2026-12-07</time></div>
@@ -251,7 +254,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Multiple locations, North America</dd></div>
 </dl>
 
-<a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Datascale</span><time>2026-12-03</time></div>
@@ -265,7 +268,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Seoul, South Korea</dd></div>
 </dl>
 
-<a class="cta" href="https://console.datascale.kr/signup" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://console.datascale.kr/signup" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
@@ -279,7 +282,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
 </dl>
 
-<a class="cta" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
@@ -292,8 +295,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>1 TB Traffic</dd></div>
 <div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
-<a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">${T().copy}</button></div>
+<a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">CloudServer</span><time>2026-11-30</time></div>
@@ -307,7 +310,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Los Angeles, New York</dd></div>
 </dl>
 
-<a class="cta" href="https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/1gb-vps-bf-2026" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/1gb-vps-bf-2026" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">CloudServer</span><time>2026-11-30</time></div>
@@ -321,7 +324,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Los Angeles, New York</dd></div>
 </dl>
 
-<a class="cta" href="https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/2gb-vps-bf-2026" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/2gb-vps-bf-2026" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">SmartHost</span><time>2026-11-30</time></div>
@@ -334,8 +337,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>2TB</dd></div>
 <div class="wide"><dt>Location</dt><dd>Multiple</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>BF2026-VCXV</strong></span><button type="button" onclick="copyCode('BF2026-VCXV',this)">Copy</button></div>
-<a class="cta" href="https://www.smarthost.net/aff.php?aff=409" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>BF2026-VCXV</strong></span><button type="button" onclick="copyCode('BF2026-VCXV',this)">${T().copy}</button></div>
+<a class="cta" href="https://www.smarthost.net/aff.php?aff=409" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">SmartHost</span><time>2026-11-30</time></div>
@@ -348,8 +351,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>1TB</dd></div>
 <div class="wide"><dt>Location</dt><dd>Multiple - 30+ Data Center Locations</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>BF2026-LLRF</strong></span><button type="button" onclick="copyCode('BF2026-LLRF',this)">Copy</button></div>
-<a class="cta" href="https://www.smarthost.net/aff.php?aff=409" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>BF2026-LLRF</strong></span><button type="button" onclick="copyCode('BF2026-LLRF',this)">${T().copy}</button></div>
+<a class="cta" href="https://www.smarthost.net/aff.php?aff=409" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">HostUS</span><time>2026-11-28</time></div>
@@ -363,7 +366,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Atlanta, Dallas, Los Angeles, Washington D.C., London, Amsterdam, Hong Kong, Singapore</dd></div>
 </dl>
 
-<a class="cta" href="https://my.hostus.us/cart.php?a=add&amp;pid=447" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://my.hostus.us/cart.php?a=add&amp;pid=447" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">RackGenius</span><time>2026-11-28</time></div>
@@ -376,8 +379,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>3TB transfer</dd></div>
 <div class="wide"><dt>Location</dt><dd>Grand Rapids, MI or Detroit, MI</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>RGLET35M26</strong></span><button type="button" onclick="copyCode('RGLET35M26',this)">Copy</button></div>
-<a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>RGLET35M26</strong></span><button type="button" onclick="copyCode('RGLET35M26',this)">${T().copy}</button></div>
+<a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Paradise Hosting</span><time>2026-11-28</time></div>
@@ -391,7 +394,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Buffalo, NY</dd></div>
 </dl>
 
-<a class="cta" href="https://paradisehosting.xyz/vps/build" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://paradisehosting.xyz/vps/build" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">SVR4U</span><time>2026-11-28</time></div>
@@ -404,8 +407,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>1TB</dd></div>
 <div class="wide"><dt>Location</dt><dd>Malaysia / USA Oregon</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>SEGSJ1ZL0Z</strong></span><button type="button" onclick="copyCode('SEGSJ1ZL0Z',this)">Copy</button></div>
-<a class="cta" href="https://billing.svr4u.com/vps.php" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>SEGSJ1ZL0Z</strong></span><button type="button" onclick="copyCode('SEGSJ1ZL0Z',this)">${T().copy}</button></div>
+<a class="cta" href="https://billing.svr4u.com/vps.php" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">RackGenius</span><time>2026-11-27</time></div>
@@ -418,8 +421,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>2TB transfer</dd></div>
 <div class="wide"><dt>Location</dt><dd>Grand Rapids, MI or Detroit, MI</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>RG26LET35M</strong></span><button type="button" onclick="copyCode('RG26LET35M',this)">Copy</button></div>
-<a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/2gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>RG26LET35M</strong></span><button type="button" onclick="copyCode('RG26LET35M',this)">${T().copy}</button></div>
+<a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/2gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">ServaRica</span><time>2026-11-27</time></div>
@@ -433,7 +436,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Montreal, Canada</dd></div>
 </dl>
 
-<a class="cta" href="https://servarica.com/black-friday/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://servarica.com/black-friday/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">Servury</span><time>2026-11-22</time></div>
@@ -447,7 +450,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Amsterdam, NL / Montreal, CA</dd></div>
 </dl>
 
-<a class="cta" href="https://servury.com/servers/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://servury.com/servers/" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">GenixNode</span><time>2026-11-21</time></div>
@@ -461,7 +464,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Istanbul, Turkey (starting price; 14 locations, regional surcharge applies)</dd></div>
 </dl>
 
-<a class="cta" href="https://genixnode.com/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://genixnode.com/vps" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">ServerHost</span><time>2026-11-19</time></div>
@@ -474,8 +477,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div><dt>Bandwidth</dt><dd>N/A</dd></div>
 <div class="wide"><dt>Location</dt><dd>N/A</dd></div>
 </dl>
-<div class="promo"><span>Code <strong>OCTRYZI92GB</strong></span><button type="button" onclick="copyCode('OCTRYZI92GB',this)">Copy</button></div>
-<a class="cta" href="https://vpshostingservice.co/order/ryzen-i9-linux/2-gb?billingcycle=annually" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="promo"><span>${T().code} <strong>OCTRYZI92GB</strong></span><button type="button" onclick="copyCode('OCTRYZI92GB',this)">${T().copy}</button></div>
+<a class="cta" href="https://vpshostingservice.co/order/ryzen-i9-linux/2-gb?billingcycle=annually" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">DediRock</span><time>2026-11-18</time></div>
@@ -489,7 +492,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>Buffalo, NY</dd></div>
 </dl>
 
-<a class="cta" href="https://billing.dedirock.com/index.php/store/the-dedirock-high-ram-vps/dedirock-high-ram-vps-core" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://billing.dedirock.com/index.php/store/the-dedirock-high-ram-vps/dedirock-high-ram-vps-core" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 <article class="card">
 <div class="card-top"><span class="provider">DediRock</span><time>2026-11-13</time></div>
@@ -503,32 +506,73 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="wide"><dt>Location</dt><dd>New York</dd></div>
 </dl>
 
-<a class="cta" href="https://billing.dedirock.com/index.php/store/promo-vp/promo-vps-star-ny" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<a class="cta" href="https://billing.dedirock.com/index.php/store/promo-vp/promo-vps-star-ny" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>
 </div>
 </main>
-<footer><div class="wrap"><span>Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.</span><span>Sources: LowEndBox · LowEndTalk</span></div></footer>
+<footer><div class="wrap"><span data-i18n="footerNote">Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.</span><span data-i18n="sources">Sources: LowEndBox · LowEndTalk</span></div></footer>
 <script>
 let allDeals = [], maxPrice = null;
+
+const I18N = {
+  en: {updated:'Updated', tagline:'Daily cheap VPS & server tracker', eyebrow:'Hand-picked · Updated daily',
+    h1a:'Serious servers.', h1b:'Silly-low prices.',
+    heroP:'Every deal below is under $5/month or $35/year, collected daily from LowEndBox and LowEndTalk. Search, filter, and grab one before it sells out.',
+    statDeals:'Active deals', statProviders:'Providers', statLowest:'Lowest entry',
+    search:'Search provider, location, NVMe, RAM…', allCycles:'All cycles', yearly:'Yearly', monthly:'Monthly',
+    newest:'Newest first', priceAsc:'Lowest price', priceDesc:'Highest price', permoAsc:'Lowest $/month',
+    all:'All', us:'United States', germany:'Germany', netherlands:'Netherlands', under15:'Under $15/year',
+    footerNote:'Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.',
+    sources:'Sources: LowEndBox · LowEndTalk',
+    showing:n=>`Showing ${n} active deal${n===1?'':'s'}`, empty:'No matching deals. Try a different search.',
+    viewDeal:'View deal →', code:'Code', copy:'Copy', copied:'Copied!',
+    cpu:'CPU', ram:'RAM', storage:'Storage', bandwidth:'Bandwidth', location:'Location',
+    perMo:v=>`≈ $${v}/mo`, cycle:c=>'/ '+c.toLowerCase(), langBtn:'中文'},
+  zh: {updated:'更新于', tagline:'每日低价 VPS 与服务器追踪', eyebrow:'精选优惠 · 每日更新',
+    h1a:'正经服务器。', h1b:'离谱低价。',
+    heroP:'下面每条优惠都低于 $5/月或 $35/年，每日从 LowEndBox 与 LowEndTalk 收集。搜一搜、筛一筛，售罄前拿下。',
+    statDeals:'在售优惠', statProviders:'商家', statLowest:'最低月均',
+    search:'搜索商家、机房、NVMe、内存…', allCycles:'全部周期', yearly:'年付', monthly:'月付',
+    newest:'最新优先', priceAsc:'价格最低', priceDesc:'价格最高', permoAsc:'月均最低',
+    all:'全部', us:'美国', germany:'德国', netherlands:'荷兰', under15:'$15/年以下',
+    footerNote:'Budget VPS Deals — 价格每日核查，下单前请以商家页面为准。',
+    sources:'来源：LowEndBox · LowEndTalk',
+    showing:n=>`共 ${n} 条在售优惠`, empty:'没有匹配的优惠，换个关键词试试。',
+    viewDeal:'查看优惠 →', code:'优惠码', copy:'复制', copied:'已复制!',
+    cpu:'CPU', ram:'内存', storage:'硬盘', bandwidth:'流量', location:'机房位置',
+    perMo:v=>`≈ $${v}/月`, cycle:c=>'/ '+(c==='Yearly'?'年付':'月付'), langBtn:'EN'}
+};
+let lang = localStorage.getItem('vps-lang') || (navigator.language && navigator.language.startsWith('zh') ? 'zh' : 'en');
+const T = () => I18N[lang];
+function applyLang(){
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-i18n]').forEach(el => { const v = T()[el.dataset.i18n]; if (typeof v === 'string') el.textContent = v; });
+  $('searchInput').placeholder = T().search;
+  $('langBtn').textContent = T().langBtn;
+  localStorage.setItem('vps-lang', lang);
+  if (allDeals.length) renderDeals();
+}
+$('langBtn').addEventListener('click', () => { lang = lang === 'zh' ? 'en' : 'zh'; applyLang(); });
+
 const $ = id => document.getElementById(id);
 function escapeHtml(s){return String(s ?? 'N/A').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function perMonth(d){return d.billing_cycle === 'Yearly' ? d.price_usd / 12 : d.price_usd;}
-function copyCode(code, btn){navigator.clipboard.writeText(code).then(() => {const old = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => btn.textContent = old, 1500);});}
+function copyCode(code, btn){navigator.clipboard.writeText(code).then(() => {const old = btn.textContent; btn.textContent = T().copied; setTimeout(() => btn.textContent = old, 1500);});}
 function cardHtml(d){
   const hasPromo = d.promo_code && d.promo_code !== 'N/A';
   return `<article class="card">
 <div class="card-top"><span class="provider">${escapeHtml(d.provider)}</span><time>${escapeHtml(d.source_date)}</time></div>
 <h2>${escapeHtml(d.title)}</h2>
-<div class="price"><span class="amount">$${Number(d.price_usd).toFixed(2)}</span><span class="cycle">/ ${escapeHtml(String(d.billing_cycle).toLowerCase())}</span><span class="permo">≈ $${perMonth(d).toFixed(2)}/mo</span></div>
+<div class="price"><span class="amount">$${Number(d.price_usd).toFixed(2)}</span><span class="cycle">${T().cycle(d.billing_cycle)}</span><span class="permo">${T().perMo(perMonth(d).toFixed(2))}</span></div>
 <dl class="specs">
-<div><dt>CPU</dt><dd>${escapeHtml(d.cpu)}</dd></div>
-<div><dt>RAM</dt><dd>${escapeHtml(d.ram)}</dd></div>
-<div><dt>Storage</dt><dd>${escapeHtml(d.storage)}</dd></div>
-<div><dt>Bandwidth</dt><dd>${escapeHtml(d.bandwidth)}</dd></div>
-<div class="wide"><dt>Location</dt><dd>${escapeHtml(d.location)}</dd></div>
+<div><dt>${T().cpu}</dt><dd>${escapeHtml(d.cpu)}</dd></div>
+<div><dt>${T().ram}</dt><dd>${escapeHtml(d.ram)}</dd></div>
+<div><dt>${T().storage}</dt><dd>${escapeHtml(d.storage)}</dd></div>
+<div><dt>${T().bandwidth}</dt><dd>${escapeHtml(d.bandwidth)}</dd></div>
+<div class="wide"><dt>${T().location}</dt><dd>${escapeHtml(d.location)}</dd></div>
 </dl>
-${hasPromo ? `<div class="promo"><span>Code <strong>${escapeHtml(d.promo_code)}</strong></span><button type="button" onclick="copyCode('${escapeHtml(d.promo_code)}',this)">Copy</button></div>` : ''}
-<a class="cta" href="${escapeHtml(d.deal_url)}" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+${hasPromo ? `<div class="promo"><span>${T().code} <strong>${escapeHtml(d.promo_code)}</strong></span><button type="button" onclick="copyCode('${escapeHtml(d.promo_code)}',this)">${T().copy}</button></div>` : ''}
+<a class="cta" href="${escapeHtml(d.deal_url)}" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
 </article>`;
 }
 function renderDeals(){
@@ -544,8 +588,8 @@ function renderDeals(){
   else if (sort === 'price_desc') list.sort((a,b) => b.price_usd - a.price_usd);
   else if (sort === 'permo_asc') list.sort((a,b) => perMonth(a) - perMonth(b));
   else list.sort((a,b) => String(b.source_date || '').localeCompare(String(a.source_date || '')));
-  $('statusText').textContent = `Showing ${list.length} active deal${list.length === 1 ? '' : 's'}`;
-  $('dealsGrid').innerHTML = list.length ? list.map(cardHtml).join('') : '<div class="empty">No matching deals. Try a different search.</div>';
+  $('statusText').textContent = T().showing(list.length);
+  $('dealsGrid').innerHTML = list.length ? list.map(cardHtml).join('') : `<div class="empty">${T().empty}</div>`;
 }
 async function loadDeals(){
   try {
@@ -572,6 +616,7 @@ document.querySelectorAll('#chips .chip').forEach(chip => chip.addEventListener(
   $('searchInput').value = chip.dataset.q || '';
   renderDeals();
 }));
+applyLang();
 loadDeals();
 </script>
 </body>
