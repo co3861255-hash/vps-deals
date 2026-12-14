@@ -513,6 +513,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <footer><div class="wrap"><span data-i18n="footerNote">Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.</span><span data-i18n="sources">Sources: LowEndBox · LowEndTalk</span></div></footer>
 <script>
 let allDeals = [], maxPrice = null;
+const $ = id => document.getElementById(id);
 
 const I18N = {
   en: {updated:'Updated', tagline:'Daily cheap VPS & server tracker', eyebrow:'Hand-picked · Updated daily',
@@ -554,7 +555,6 @@ function applyLang(){
 }
 $('langBtn').addEventListener('click', () => { lang = lang === 'zh' ? 'en' : 'zh'; applyLang(); });
 
-const $ = id => document.getElementById(id);
 function escapeHtml(s){return String(s ?? 'N/A').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function perMonth(d){return d.billing_cycle === 'Yearly' ? d.price_usd / 12 : d.price_usd;}
 function copyCode(code, btn){navigator.clipboard.writeText(code).then(() => {const old = btn.textContent; btn.textContent = T().copied; setTimeout(() => btn.textContent = old, 1500);});}
