@@ -71,7 +71,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <body>
 <header><div class="wrap nav">
 <div class="logo"><span class="logo-mark">▸</span><span>Budget VPS Deals<small data-i18n="tagline">Daily cheap VPS &amp; server tracker</small></span></div>
-<div class="nav-right"><div class="updated"><span data-i18n="updated">Updated</span> <b id="updatedAt">2026-12-13</b></div><select class="lang-btn" id="langSelect" aria-label="Language / 语言" onchange="setLang(this.value)">
+<div class="nav-right"><div class="updated"><span data-i18n="updated">Updated</span> <b id="updatedAt">2026-12-14</b></div><select class="lang-btn" id="langSelect" aria-label="Language / 语言" onchange="setLang(this.value)">
 <option value="zh">🌐 中文</option>
 <option value="en">🌐 English</option>
 </select></div>
@@ -82,9 +82,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <h1><span data-i18n="h1a">Serious servers.</span><br><span class="grad" data-i18n="h1b">Silly-low prices.</span></h1>
 <p data-i18n="heroP">Every deal below is under $5/month or $35/year, collected daily from LowEndBox and LowEndTalk. Search, filter, and grab one before it sells out.</p>
 <div class="stats">
-<div class="stat"><b id="statDeals">29</b><span data-i18n="statDeals">Active deals</span></div>
-<div class="stat"><b id="statProviders">19</b><span data-i18n="statProviders">Providers</span></div>
-<div class="stat"><b id="statLowest">$0.91/mo</b><span data-i18n="statLowest">Lowest entry</span></div>
+<div class="stat"><b id="statDeals">35</b><span data-i18n="statDeals">Active deals</span></div>
+<div class="stat"><b id="statProviders">21</b><span data-i18n="statProviders">Providers</span></div>
+<div class="stat"><b id="statLowest">$0.83/mo</b><span data-i18n="statLowest">Lowest entry</span></div>
 </div>
 </section>
 <div class="toolbar">
@@ -103,8 +103,92 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <button type="button" class="chip" data-max="15" data-i18n="under15">Under $15/year</button>
 </div>
 </div>
-<div id="statusText">Showing 29 active deals</div>
+<div id="statusText">Showing 35 active deals</div>
 <div id="dealsGrid" class="grid">
+<article class="card">
+<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
+<h2>Nitro 1 EPYC KVM VPS 2GB (first year)</h2>
+<div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1 vCPU (AMD EPYC 75F3)</dd></div>
+<div><dt>RAM</dt><dd>2GB RAM</dd></div>
+<div><dt>Storage</dt><dd>30GB NVMe</dd></div>
+<div><dt>Bandwidth</dt><dd>5 TB outbound per month, 1 Gbps port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Los Angeles / New Jersey / Amsterdam</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
+<a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
+<h2>Ultra 1 Ryzen KVM VPS 2GB (first year)</h2>
+<div class="price"><span class="amount">$26.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.25/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1 vCPU (AMD Ryzen 9 9950X3D)</dd></div>
+<div><dt>RAM</dt><dd>2GB RAM</dd></div>
+<div><dt>Storage</dt><dd>30GB NVMe</dd></div>
+<div><dt>Bandwidth</dt><dd>5 TB outbound per month, 1 Gbps port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Los Angeles / New Jersey / Amsterdam</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
+<a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
+<h2>KVM VPS 1GB IPv6 Only Buffalo</h2>
+<div class="price"><span class="amount">$10.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.83/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1 vCPU (Intel Xeon E5-2690 v4)</dd></div>
+<div><dt>RAM</dt><dd>1GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>30GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+
+<a class="cta" href="https://centrixnodes.net" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
+<h2>KVM VPS 1GB IPv4 Buffalo</h2>
+<div class="price"><span class="amount">$15.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.25/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1 vCPU (Intel Xeon E5-2690 v4)</dd></div>
+<div><dt>RAM</dt><dd>1GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>30GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+
+<a class="cta" href="https://centrixnodes.net/let-deals/17" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
+<h2>KVM VPS 2GB Buffalo</h2>
+<div class="price"><span class="amount">$25.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.08/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCPU (Intel Xeon E5-2690 v4)</dd></div>
+<div><dt>RAM</dt><dd>2GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>60GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+
+<a class="cta" href="https://centrixnodes.net/let-deals/18" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Monthly</h2>
+<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
+<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>100GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+
+<a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
 <article class="card">
 <div class="card-top"><span class="provider">DediRock</span><time>2026-12-12</time></div>
 <h2>2GB VPS in Buffalo or New York</h2>
