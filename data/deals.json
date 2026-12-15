@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "deals": [
     {
       "id": "godlike-nitro-1-epyc-2gb-yearly",
@@ -300,36 +300,6 @@
       "promo_code": "S8KQX51KF6",
       "deal_url": "https://my.servitro.com/store/virtual-servers/virtual-1",
       "source_date": "2026-12-02"
-    },
-    {
-      "id": "cloudserver-1gb-kvm-la-ny-yearly",
-      "provider": "CloudServer",
-      "title": "1GB KVM VPS in Los Angeles / New York",
-      "price_usd": 11.99,
-      "billing_cycle": "Yearly",
-      "cpu": "1 x vCPU",
-      "ram": "1GB RAM",
-      "storage": "20GB SSD Storage",
-      "bandwidth": "5TB Bandwidth",
-      "location": "Los Angeles, New York",
-      "promo_code": "N/A",
-      "deal_url": "https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/1gb-vps-bf-2026",
-      "source_date": "2026-11-30"
-    },
-    {
-      "id": "cloudserver-2gb-kvm-la-ny-yearly",
-      "provider": "CloudServer",
-      "title": "2GB KVM VPS in Los Angeles / New York",
-      "price_usd": 25.99,
-      "billing_cycle": "Yearly",
-      "cpu": "2 x vCPU",
-      "ram": "2GB RAM",
-      "storage": "30GB SSD Storage",
-      "bandwidth": "10TB Bandwidth",
-      "location": "Los Angeles, New York",
-      "promo_code": "N/A",
-      "deal_url": "https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/2gb-vps-bf-2026",
-      "source_date": "2026-11-30"
     },
     {
       "id": "smarthost-ryzen-9900x-1gb-yearly",
