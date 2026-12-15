@@ -48,6 +48,11 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rg
 .stat{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:14px 22px;min-width:150px}
 .stat b{display:block;font-size:24px;letter-spacing:-.02em}
 .stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em}
+.section-head{margin:34px 0 4px}
+.section-head h2{font-size:clamp(24px,4vw,34px);margin:0;letter-spacing:-.02em}
+.section-head p{color:var(--muted);margin:6px 0 0}
+.premium .card{border-color:rgba(45,212,191,.35)}
+.all-head{margin-top:40px}
 .toolbar{position:sticky;top:63px;z-index:15;background:rgba(13,20,32,.92);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:14px;margin:18px 0 14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .controls{display:flex;gap:10px;flex-wrap:wrap}
 .search{flex:1 1 280px;position:relative}
@@ -104,6 +109,139 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="stat"><b id="statLowest">$0.83/mo</b><span data-i18n="statLowest">Lowest entry</span></div>
 </div>
 </section>
+<section class="premium" id="premium">
+<div class="section-head"><h2 data-i18n="premiumTitle">⭐ Premium picks — bigger servers, still cheap</h2>
+<p data-i18n="premiumSub">4GB+ RAM machines that punch above their price. Same daily checks, higher tier.</p></div>
+<div id="premiumGrid" class="grid" style="margin-top:16px">
+<article class="card">
+<div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
+<h2>Virtual-1 EPYC Frankfurt 4GB</h2>
+<div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1 vCore AMD EPYC 7443P</dd></div>
+<div><dt>RAM</dt><dd>4 GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>25 GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>1 TB Traffic</dd></div>
+<div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
+<a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">DediRock</span><time>2026-11-18</time></div>
+<h2>High-RAM VPS Core 8GB in Buffalo</h2>
+<div class="price"><span class="amount">$24.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.08/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>1x vCore CPU</dd></div>
+<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
+<div><dt>Storage</dt><dd>20 GB HDD Storage</dd></div>
+<div><dt>Bandwidth</dt><dd>2 TB Monthly Bandwidth</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, NY</dd></div>
+</dl>
+
+<a class="cta" href="https://billing.dedirock.com/index.php/store/the-dedirock-high-ram-vps/dedirock-high-ram-vps-core" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Giver VPS</h2>
+<div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCPU</dd></div>
+<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
+<div><dt>Storage</dt><dd>100 GB RAID-10 SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
+<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
+</dl>
+
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Geek VPS</h2>
+<div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>3 vCPU</dd></div>
+<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
+<div><dt>Storage</dt><dd>256 GB RAID-10 SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
+<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
+</dl>
+
+<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Yearly</h2>
+<div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
+<div><dt>RAM</dt><dd>4 GB</dd></div>
+<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
+<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
+<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">GenixNode</span><time>2026-11-21</time></div>
+<h2>Nova VPS x4 KVM NVMe 4GB</h2>
+<div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCPU</dd></div>
+<div><dt>RAM</dt><dd>4 GB</dd></div>
+<div><dt>Storage</dt><dd>40 GB NVMe</dd></div>
+<div><dt>Bandwidth</dt><dd>Unmetered traffic (fair use), 1 Gbps port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Istanbul, Turkey (starting price; 14 locations, regional surcharge applies)</dd></div>
+</dl>
+
+<a class="cta" href="https://genixnode.com/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Monthly</h2>
+<div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
+<div><dt>RAM</dt><dd>4 GB</dd></div>
+<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
+<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
+<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Monthly</h2>
+<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
+<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
+<div><dt>Storage</dt><dd>100GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
+<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
+</dl>
+
+<a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+<article class="card">
+<div class="card-top"><span class="provider">RackGenius</span><time>2026-11-28</time></div>
+<h2>4GB Value KVM VPS in Michigan</h2>
+<div class="price"><span class="amount">$4.38</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.38/mo</span></div>
+<dl class="specs">
+<div><dt>CPU</dt><dd>2 vCPU (shared, AMD EPYC / Intel Xeon)</dd></div>
+<div><dt>RAM</dt><dd>4GB DDR4 ECC RAM</dd></div>
+<div><dt>Storage</dt><dd>50GB SSD</dd></div>
+<div><dt>Bandwidth</dt><dd>3TB transfer</dd></div>
+<div class="wide"><dt>Location</dt><dd>Grand Rapids, MI or Detroit, MI</dd></div>
+</dl>
+<div class="promo"><span>Code <strong>RGLET35M26</strong></span><button type="button" onclick="copyCode('RGLET35M26',this)">Copy</button></div>
+<a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+</article>
+</div>
+</section>
+<div class="section-head all-head"><h2 data-i18n="allTitle">All budget deals</h2></div>
 <div class="toolbar">
 <div class="controls">
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8fa3bd" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="searchInput" type="text" placeholder="Search provider, location, NVMe, RAM…" autocomplete="off" /></label>
@@ -601,6 +739,7 @@ const I18N = {
     all:'All', us:'United States', germany:'Germany', netherlands:'Netherlands', under15:'Under $15/year',
     footerNote:'Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.',
     sources:'Sources: LowEndBox · LowEndTalk',
+    premiumTitle:'⭐ Premium picks — bigger servers, still cheap', premiumSub:'4GB+ RAM machines that punch above their price. Same daily checks, higher tier.', allTitle:'All budget deals',
     showing:n=>`Showing ${n} active deal${n===1?'':'s'}`, empty:'No matching deals. Try a different search.',
     viewDeal:'View deal →', code:'Code', copy:'Copy', copied:'Copied!',
     cpu:'CPU', ram:'RAM', storage:'Storage', bandwidth:'Bandwidth', location:'Location',
@@ -614,6 +753,7 @@ const I18N = {
     all:'全部', us:'美国', germany:'德国', netherlands:'荷兰', under15:'$15/年以下',
     footerNote:'Budget VPS Deals — 价格每日核查，下单前请以商家页面为准。',
     sources:'来源：LowEndBox · LowEndTalk',
+    premiumTitle:'⭐ 高配精选 — 更强的服务器，依然便宜', premiumSub:'4GB 以上内存的高配机器，性能远超价格。同样每日核查，更高一档。', allTitle:'全部低价优惠',
     showing:n=>`共 ${n} 条在售优惠`, empty:'没有匹配的优惠，换个关键词试试。',
     viewDeal:'查看优惠 →', code:'优惠码', copy:'复制', copied:'已复制!',
     cpu:'CPU', ram:'内存', storage:'硬盘', bandwidth:'流量', location:'机房位置',
@@ -684,6 +824,9 @@ function renderDeals(){
   else list.sort((a,b) => String(b.source_date || '').localeCompare(String(a.source_date || '')));
   $('statusText').textContent = T().showing(list.length);
   $('dealsGrid').innerHTML = list.length ? list.map(cardHtml).join('') : `<div class="empty">${T().empty}</div>`;
+  const prem = allDeals.filter(d => { const m = String(d.ram).match(/([\d.]+)\s*GB/i); return m && parseFloat(m[1]) >= 4; })
+    .sort((a, b) => perMonth(a) - perMonth(b));
+  $('premiumGrid').innerHTML = prem.map(cardHtml).join('');
 }
 async function loadDeals(){
   try {
