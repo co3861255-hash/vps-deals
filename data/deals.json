@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "deals": [
+    {
+      "id": "racknerd-4gb-kvm-north-america-yearly",
+      "provider": "RackNerd",
+      "title": "4GB KVM VPS in North America",
+      "price_usd": 59.99,
+      "billing_cycle": "Yearly",
+      "cpu": "4 vCPU",
+      "ram": "4 GB",
+      "storage": "60 GB SSD",
+      "bandwidth": "10 TB Monthly Transfer",
+      "location": "Multiple locations, North America",
+      "promo_code": "N/A",
+      "deal_url": "https://my.racknerd.com/aff.php?aff=22930",
+      "source_date": "2026-12-16"
+    },
+    {
+      "id": "racknerd-1gb-kvm-north-america-yearly",
+      "provider": "RackNerd",
+      "title": "1GB KVM VPS in North America",
+      "price_usd": 21.99,
+      "billing_cycle": "Yearly",
+      "cpu": "1 vCPU",
+      "ram": "1 GB",
+      "storage": "20 GB SSD",
+      "bandwidth": "3 TB Monthly Transfer",
+      "location": "Multiple locations, North America",
+      "promo_code": "N/A",
+      "deal_url": "https://my.racknerd.com/aff.php?aff=22930",
+      "source_date": "2026-12-16"
+    },
+    {
+      "id": "xhosts-xmas-gold-16gb-monthly",
+      "provider": "xHosts",
+      "title": "Xmas Gold Special 16GB VPS",
+      "price_usd": 9.8,
+      "billing_cycle": "Monthly",
+      "cpu": "4vCore - Gold CU",
+      "ram": "16GB Ram",
+      "storage": "100GB SSD Storage",
+      "bandwidth": "Unmetered Bandwidth @ 1G",
+      "location": "Maidenhead, United Kingdom",
+      "promo_code": "N/A",
+      "deal_url": "https://my.xhosts.uk/?cmd=cart&action=add&id=967",
+      "source_date": "2026-12-15"
+    },
     {
       "id": "cubepath-spot-2gb-monthly",
       "provider": "CubePath",
@@ -317,21 +362,6 @@
       "source_date": "2026-12-08"
     },
     {
-      "id": "racknerd-1gb-kvm-north-america-yearly",
-      "provider": "RackNerd",
-      "title": "1GB KVM VPS in North America",
-      "price_usd": 21.99,
-      "billing_cycle": "Yearly",
-      "cpu": "1 vCPU",
-      "ram": "1 GB",
-      "storage": "20 GB SSD",
-      "bandwidth": "3 TB Monthly Transfer",
-      "location": "Multiple locations, North America",
-      "promo_code": "N/A",
-      "deal_url": "https://my.racknerd.com/aff.php?aff=22930",
-      "source_date": "2026-12-07"
-    },
-    {
       "id": "datascale-nano-epyc-seoul-1gb",
       "provider": "Datascale",
       "title": "Nano EPYC KVM VPS Seoul 1GB",
@@ -375,36 +405,6 @@
       "promo_code": "S8KQX51KF6",
       "deal_url": "https://my.servitro.com/store/virtual-servers/virtual-1",
       "source_date": "2026-12-02"
-    },
-    {
-      "id": "smarthost-ryzen-9900x-1gb-yearly",
-      "provider": "SmartHost",
-      "title": "Ryzen 9900X KVM NVMe VPS 1GB",
-      "price_usd": 15.95,
-      "billing_cycle": "Yearly",
-      "cpu": "1 vCPU",
-      "ram": "1GB DDR5",
-      "storage": "25GB GEN4 NVME SSD",
-      "bandwidth": "2TB",
-      "location": "Multiple",
-      "promo_code": "BF2026-VCXV",
-      "deal_url": "https://www.smarthost.net/aff.php?aff=409",
-      "source_date": "2026-11-30"
-    },
-    {
-      "id": "smarthost-basic-kvm-1gb-yearly",
-      "provider": "SmartHost",
-      "title": "Basic KVM NVMe Annual VPS 1GB",
-      "price_usd": 10.95,
-      "billing_cycle": "Yearly",
-      "cpu": "1 vCPU",
-      "ram": "1GB",
-      "storage": "10GB NVME SSD",
-      "bandwidth": "1TB",
-      "location": "Multiple - 30+ Data Center Locations",
-      "promo_code": "BF2026-LLRF",
-      "deal_url": "https://www.smarthost.net/aff.php?aff=409",
-      "source_date": "2026-11-30"
     },
     {
       "id": "hostus-1gb-kvm-8-cities-yearly",
