@@ -344,7 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="controls">
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8fa3bd" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="searchInput" type="text" placeholder="Search provider, location, NVMe, RAM…" autocomplete="off" /></label>
 <select id="cycleFilter" aria-label="Billing cycle"><option value="ALL" data-i18n="allCycles">All cycles</option><option value="Yearly" data-i18n="yearly">Yearly</option><option value="Monthly" data-i18n="monthly">Monthly</option></select>
-<select id="sortSelect" aria-label="Sort deals"><option value="newest" data-i18n="newest">Newest first</option><option value="price_asc" data-i18n="priceAsc">Lowest price</option><option value="price_desc" data-i18n="priceDesc">Highest price</option><option value="permo_asc" data-i18n="permoAsc">Lowest $/month</option></select>
+<select id="sortSelect" aria-label="Sort deals"><option value="newest" data-i18n="newest">Newest first</option><option value="price_asc" data-i18n="priceAsc">Lowest price</option><option value="price_desc" data-i18n="priceDesc">Highest price</option><option value="permo_asc" data-i18n="permoAsc">Lowest $/month</option><option value="value_asc" data-i18n="valueAsc">Best value ($/GB/mo)</option></select>
 </div>
 <div class="chips" id="chips">
 <button type="button" class="chip" data-q="" data-i18n="all">All</button>
@@ -917,7 +917,7 @@ const I18N = {
     heroP:'Budget deals under $5/month or $35/year, plus premium 4GB+ RAM picks under $10/month or $70/year — collected daily from LowEndBox and LowEndTalk. Search, filter, and grab one before it sells out.',
     statDeals:'Active deals', statProviders:'Providers', statLowest:'Lowest entry',
     search:'Search provider, location, NVMe, RAM…', allCycles:'All cycles', yearly:'Yearly', monthly:'Monthly',
-    newest:'Newest first', priceAsc:'Lowest price', priceDesc:'Highest price', permoAsc:'Lowest $/month',
+    newest:'Newest first', priceAsc:'Lowest price', priceDesc:'Highest price', permoAsc:'Lowest $/month', valueAsc:'Best value ($/GB/mo)',
     all:'All', us:'United States', germany:'Germany', netherlands:'Netherlands', under15:'Under $15/year',
     footerNote:'Budget VPS Deals — prices checked daily, always confirm on the provider page before ordering.',
     sources:'Sources: LowEndBox · LowEndTalk',
@@ -931,7 +931,7 @@ const I18N = {
     heroP:'低价档低于 $5/月或 $35/年，高配精选为 4GB 以上内存、低于 $10/月或 $70/年，每日从 LowEndBox 与 LowEndTalk 收集。搜一搜、筛一筛，售罄前拿下。',
     statDeals:'在售优惠', statProviders:'商家', statLowest:'最低月均',
     search:'搜索商家、机房、NVMe、内存…', allCycles:'全部周期', yearly:'年付', monthly:'月付',
-    newest:'最新优先', priceAsc:'价格最低', priceDesc:'价格最高', permoAsc:'月均最低',
+    newest:'最新优先', priceAsc:'价格最低', priceDesc:'价格最高', permoAsc:'月均最低', valueAsc:'性价比（每GB月均）',
     all:'全部', us:'美国', germany:'德国', netherlands:'荷兰', under15:'$15/年以下',
     footerNote:'Budget VPS Deals — 价格每日核查，下单前请以商家页面为准。',
     sources:'来源：LowEndBox · LowEndTalk',
@@ -960,6 +960,8 @@ $('langSelect').addEventListener('change', e => setLang(e.target.value));
 
 function escapeHtml(s){return String(s ?? 'N/A').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function perMonth(d){return d.billing_cycle === 'Yearly' ? d.price_usd / 12 : d.price_usd;}
+function ramGB(d){const m=String(d.ram).match(/([\d.]+)\s*(GB|MB)/i);if(!m)return 0;const v=parseFloat(m[1]);return m[2].toUpperCase()==='MB'?v/1024:v;}
+function valuePerGB(d){const r=ramGB(d);return r>0?perMonth(d)/r:Number.POSITIVE_INFINITY;}
 function copyCode(code, btn){
   const done = () => { const old = btn.textContent; btn.textContent = T().copied; setTimeout(() => btn.textContent = old, 1500); };
   if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1003,6 +1005,7 @@ function renderDeals(){
   if (sort === 'price_asc') list.sort((a,b) => a.price_usd - b.price_usd);
   else if (sort === 'price_desc') list.sort((a,b) => b.price_usd - a.price_usd);
   else if (sort === 'permo_asc') list.sort((a,b) => perMonth(a) - perMonth(b));
+  else if (sort === 'value_asc') list.sort((a,b) => valuePerGB(a) - valuePerGB(b));
   else list.sort((a,b) => String(b.source_date || '').localeCompare(String(a.source_date || '')));
   $('statusText').textContent = T().showing(list.length);
   $('dealsGrid').innerHTML = list.length ? list.map(cardHtml).join('') : `<div class="empty">${T().empty}</div>`;
