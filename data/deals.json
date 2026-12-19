@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "deals": [
     {
       "id": "hostodo-epyc-2g-monthly",
@@ -645,36 +645,6 @@
       "promo_code": "SEGSJ1ZL0Z",
       "deal_url": "https://billing.svr4u.com/vps.php",
       "source_date": "2026-11-28"
-    },
-    {
-      "id": "rackgenius-2gb-value-kvm-michigan-monthly",
-      "provider": "RackGenius",
-      "title": "2GB Value KVM VPS in Michigan",
-      "price_usd": 2.5,
-      "billing_cycle": "Monthly",
-      "cpu": "2 vCPU (shared, AMD EPYC / Intel Xeon)",
-      "ram": "2GB DDR4 ECC RAM",
-      "storage": "25GB SSD",
-      "bandwidth": "2TB transfer",
-      "location": "Grand Rapids, MI or Detroit, MI",
-      "promo_code": "RG26LET35M",
-      "deal_url": "https://my.rackgenius.com/store/value-kvm-vps-michigan/2gb-value-kvm-vps",
-      "source_date": "2026-11-27"
-    },
-    {
-      "id": "servarica-shared-slim-2-2gb-monthly",
-      "provider": "ServaRica",
-      "title": "Shared Slim 2 EPYC VPS 2GB",
-      "price_usd": 4,
-      "billing_cycle": "Monthly",
-      "cpu": "2 vCPU AMD EPYC 7452 or 7532",
-      "ram": "2 GB",
-      "storage": "60 GB NVMe",
-      "bandwidth": "4 TB transfer",
-      "location": "Montreal, Canada",
-      "promo_code": "N/A",
-      "deal_url": "https://servarica.com/black-friday/",
-      "source_date": "2026-11-27"
     }
   ]
 }

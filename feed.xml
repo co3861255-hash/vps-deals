@@ -6,7 +6,7 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Hostodo EPYC-2G1C32GN KVM VPS — $3.50/month</title>
       <link>https://hostodo.com/nvme-kvm</link>
@@ -307,20 +307,6 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#svr4u-standard-a1-2gb-monthly</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <description>CPU: 1 vCPU · RAM: 2GB · Storage: 20GB · Bandwidth: 1TB · Location: Malaysia / USA Oregon · Promo code: SEGSJ1ZL0Z</description>
-    </item>
-    <item>
-      <title>RackGenius 2GB Value KVM VPS in Michigan — $2.50/month</title>
-      <link>https://my.rackgenius.com/store/value-kvm-vps-michigan/2gb-value-kvm-vps</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#rackgenius-2gb-value-kvm-michigan-monthly</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU (shared, AMD EPYC / Intel Xeon) · RAM: 2GB DDR4 ECC RAM · Storage: 25GB SSD · Bandwidth: 2TB transfer · Location: Grand Rapids, MI or Detroit, MI · Promo code: RG26LET35M</description>
-    </item>
-    <item>
-      <title>ServaRica Shared Slim 2 EPYC VPS 2GB — $4.00/month</title>
-      <link>https://servarica.com/black-friday/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#servarica-shared-slim-2-2gb-monthly</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU AMD EPYC 7452 or 7532 · RAM: 2 GB · Storage: 60 GB NVMe · Bandwidth: 4 TB transfer · Location: Montreal, Canada</description>
     </item>
   </channel>
 </rss>
