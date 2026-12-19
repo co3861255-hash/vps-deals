@@ -69,6 +69,8 @@ select{background:var(--bg);border:1px solid var(--line);color:var(--text);borde
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;padding-bottom:56px}
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s,box-shadow .18s}
 .card:hover{transform:translateY(-3px);border-color:rgba(45,212,191,.45);box-shadow:0 20px 44px rgba(0,0,0,.42)}
+.card{scroll-margin-top:150px}
+.card:target{border-color:var(--teal);box-shadow:0 0 0 2px rgba(45,212,191,.55),0 20px 44px rgba(0,0,0,.42)}
 .card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
 .provider{color:var(--teal);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.25);font-size:11.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .card-top time{color:var(--faint);font-size:12px}
@@ -114,7 +116,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="section-head"><h2 data-i18n="premiumTitle">⭐ Premium picks — bigger servers, still cheap</h2>
 <p data-i18n="premiumSub">4GB+ RAM machines that punch above their price. Same daily checks, higher tier.</p></div>
 <div id="premiumGrid" class="grid" style="margin-top:16px">
-<article class="card">
+<article class="card" id="premium-servitro-virtual1-epyc-4gb-frankfurt-yearly">
 <div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
 <h2>Virtual-1 EPYC Frankfurt 4GB</h2>
 <div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
@@ -128,7 +130,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
 <a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-vpsnerds-cloud-giver-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Giver VPS</h2>
 <div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
@@ -142,7 +144,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-vpsnerds-cloud-geek-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Geek VPS</h2>
 <div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
@@ -156,7 +158,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-enderhost-ny-budget-kvm-4gb-yearly">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
 <h2>NY Budget KVM VPS 4GB Yearly</h2>
 <div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
@@ -170,7 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
 <a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-natvps-lxc-nat-4g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-4G NAT VPS Vilnius</h2>
 <div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
@@ -184,7 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-centrixnodes-4gb-buffalo-yearly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 4GB Buffalo Yearly</h2>
 <div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
@@ -198,7 +200,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-enderhost-ny-budget-kvm-4gb-monthly">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
 <h2>NY Budget KVM VPS 4GB Monthly</h2>
 <div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
@@ -212,7 +214,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
 <a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-natvps-kvm-nat-4g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2>
 <div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
@@ -226,7 +228,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-centrixnodes-4gb-buffalo-monthly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 4GB Buffalo Monthly</h2>
 <div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
@@ -240,7 +242,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-rackgenius-4gb-value-kvm-michigan-monthly">
 <div class="card-top"><span class="provider">RackGenius</span><time>2026-11-28</time></div>
 <h2>4GB Value KVM VPS in Michigan</h2>
 <div class="price"><span class="amount">$4.38</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.38/mo</span></div>
@@ -254,7 +256,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>RGLET35M26</strong></span><button type="button" onclick="copyCode('RGLET35M26',this)">Copy</button></div>
 <a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-cubepath-spot-4gb-monthly">
 <div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
 <h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2>
 <div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
@@ -268,7 +270,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-racknerd-4gb-kvm-north-america-yearly">
 <div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
 <h2>4GB KVM VPS in North America</h2>
 <div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
@@ -282,7 +284,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-natvps-lxc-nat-8g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-8G NAT VPS Vilnius</h2>
 <div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
@@ -296,7 +298,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-hostodo-epyc-4g-monthly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-4G2C64GN KVM VPS</h2>
 <div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
@@ -310,7 +312,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-centrixnodes-8gb-buffalo-monthly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 8GB Buffalo Monthly</h2>
 <div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
@@ -324,7 +326,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-cubepath-spot-8gb-monthly">
 <div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
 <h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2>
 <div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
@@ -338,7 +340,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-vds-net-nl-vps-2-monthly">
 <div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
 <h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2>
 <div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
@@ -352,7 +354,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
 <a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-hostodo-epyc-8g-monthly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-8G3C128GN KVM VPS</h2>
 <div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
@@ -366,7 +368,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="premium-xhosts-xmas-gold-16gb-monthly">
 <div class="card-top"><span class="provider">xHosts</span><time>2026-12-15</time></div>
 <h2>Xmas Gold Special 16GB VPS</h2>
 <div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
@@ -401,7 +403,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 </div>
 <div id="statusText">Showing 43 active deals</div>
 <div id="dealsGrid" class="grid">
-<article class="card">
+<article class="card" id="hostodo-epyc-2g-monthly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-2G1C32GN KVM VPS</h2>
 <div class="price"><span class="amount">$3.50</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.50/mo</span></div>
@@ -415,7 +417,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="hostodo-epyc-1g-yearly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-1G1C16GN KVM VPS</h2>
 <div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
@@ -429,7 +431,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="hostodo-epyc-4g-monthly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-4G2C64GN KVM VPS</h2>
 <div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
@@ -443,7 +445,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="hostodo-epyc-8g-monthly">
 <div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
 <h2>EPYC-8G3C128GN KVM VPS</h2>
 <div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
@@ -457,7 +459,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vds-net-nl-vps-1-monthly">
 <div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
 <h2>NL VPS-1 AMD EPYC VPS Amsterdam</h2>
 <div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
@@ -471,7 +473,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
 <a class="cta" href="https://my.vds.net/store/vps/vps-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vds-net-nl-vps-2-monthly">
 <div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
 <h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2>
 <div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
@@ -485,7 +487,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
 <a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-lxc-nat-4g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-4G NAT VPS Vilnius</h2>
 <div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
@@ -499,7 +501,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-lxc-nat-8g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-8G NAT VPS Vilnius</h2>
 <div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
@@ -513,7 +515,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-kvm-nat-4g-vilnius-monthly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2>
 <div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
@@ -527,7 +529,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-lxc-nat-256-tampa-yearly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-256 NAT VPS Tampa</h2>
 <div class="price"><span class="amount">$5.50</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.46/mo</span></div>
@@ -541,7 +543,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-256/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-lxc-nat-1g-tampa-yearly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-1G NAT VPS Tampa</h2>
 <div class="price"><span class="amount">$11.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
@@ -555,7 +557,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-1g/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="natvps-lxc-nat-2g-tampa-yearly">
 <div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
 <h2>LXC-NAT-2G NAT VPS Tampa</h2>
 <div class="price"><span class="amount">$17.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
@@ -569,7 +571,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-2g/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="racknerd-4gb-kvm-north-america-yearly">
 <div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
 <h2>4GB KVM VPS in North America</h2>
 <div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
@@ -583,7 +585,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="racknerd-1gb-kvm-north-america-yearly">
 <div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
 <h2>1GB KVM VPS in North America</h2>
 <div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
@@ -597,7 +599,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="xhosts-xmas-gold-16gb-monthly">
 <div class="card-top"><span class="provider">xHosts</span><time>2026-12-15</time></div>
 <h2>Xmas Gold Special 16GB VPS</h2>
 <div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
@@ -611,7 +613,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="cubepath-spot-2gb-monthly">
 <div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
 <h2>Spot VPS 2GB (hourly billed, monthly equiv.)</h2>
 <div class="price"><span class="amount">$3.12</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.12/mo</span></div>
@@ -625,7 +627,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.nano.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="cubepath-spot-4gb-monthly">
 <div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
 <h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2>
 <div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
@@ -639,7 +641,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="cubepath-spot-8gb-monthly">
 <div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
 <h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2>
 <div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
@@ -653,7 +655,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="godlike-nitro-1-epyc-2gb-yearly">
 <div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
 <h2>Nitro 1 EPYC KVM VPS 2GB (first year)</h2>
 <div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
@@ -667,7 +669,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
 <a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="godlike-ultra-1-ryzen-2gb-yearly">
 <div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
 <h2>Ultra 1 Ryzen KVM VPS 2GB (first year)</h2>
 <div class="price"><span class="amount">$26.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.25/mo</span></div>
@@ -681,7 +683,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
 <a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-8gb-buffalo-monthly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 8GB Buffalo Monthly</h2>
 <div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
@@ -695,7 +697,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-4gb-buffalo-yearly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 4GB Buffalo Yearly</h2>
 <div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
@@ -709,7 +711,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-1gb-ipv6-buffalo-yearly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 1GB IPv6 Only Buffalo</h2>
 <div class="price"><span class="amount">$10.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.83/mo</span></div>
@@ -723,7 +725,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/16" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-1gb-ipv4-buffalo-yearly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 1GB IPv4 Buffalo</h2>
 <div class="price"><span class="amount">$15.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.25/mo</span></div>
@@ -737,7 +739,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/17" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-2gb-buffalo-yearly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 2GB Buffalo</h2>
 <div class="price"><span class="amount">$25.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.08/mo</span></div>
@@ -751,7 +753,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/18" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="centrixnodes-4gb-buffalo-monthly">
 <div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
 <h2>KVM VPS 4GB Buffalo Monthly</h2>
 <div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
@@ -765,7 +767,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="dedirock-2gb-vps-buffalo-ny-yearly">
 <div class="card-top"><span class="provider">DediRock</span><time>2026-12-12</time></div>
 <h2>2GB VPS in Buffalo or New York</h2>
 <div class="price"><span class="amount">$12.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.07/mo</span></div>
@@ -779,7 +781,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vpsnerds-cloud-starter-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Starter VPS</h2>
 <div class="price"><span class="amount">$18.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
@@ -793,7 +795,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vpsnerds-cloud-duppa-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Duppa VPS</h2>
 <div class="price"><span class="amount">$21.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.75/mo</span></div>
@@ -807,7 +809,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vpsnerds-cloud-giver-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Giver VPS</h2>
 <div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
@@ -821,7 +823,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="vpsnerds-cloud-geek-yearly">
 <div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
 <h2>Christmas Cloud Geek VPS</h2>
 <div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
@@ -835,7 +837,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="antihost-xeon-xxs-netherlands-yearly">
 <div class="card-top"><span class="provider">Antihost</span><time>2026-12-11</time></div>
 <h2>Xeon XXS KVM VPS Netherlands</h2>
 <div class="price"><span class="amount">$23.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.99/mo</span></div>
@@ -849,7 +851,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>1XXXS20LET</strong></span><button type="button" onclick="copyCode('1XXXS20LET',this)">Copy</button></div>
 <a class="cta" href="https://antihost.com/lowendtalk-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="inet-ws-kvm-vps-1-monthly">
 <div class="card-top"><span class="provider">INET.WS</span><time>2026-12-10</time></div>
 <h2>KVM VPS-1 Monthly</h2>
 <div class="price"><span class="amount">$3.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.00/mo</span></div>
@@ -863,7 +865,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LL7X516MK2</strong></span><button type="button" onclick="copyCode('LL7X516MK2',this)">Copy</button></div>
 <a class="cta" href="https://inet.ws/manage/store/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="enderhost-ny-budget-kvm-4gb-monthly">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
 <h2>NY Budget KVM VPS 4GB Monthly</h2>
 <div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
@@ -877,7 +879,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
 <a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="enderhost-ny-budget-kvm-4gb-yearly">
 <div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
 <h2>NY Budget KVM VPS 4GB Yearly</h2>
 <div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
@@ -891,7 +893,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
 <a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="fourplex-nyc-ryzen-vps-m-2gb">
 <div class="card-top"><span class="provider">Fourplex</span><time>2026-12-08</time></div>
 <h2>NYC Ryzen 9000 VPS M 2GB</h2>
 <div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
@@ -905,7 +907,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>CODE_C4a</strong></span><button type="button" onclick="copyCode('CODE_C4a',this)">Copy</button></div>
 <a class="cta" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="datascale-nano-epyc-seoul-1gb">
 <div class="card-top"><span class="provider">Datascale</span><time>2026-12-03</time></div>
 <h2>Nano EPYC KVM VPS Seoul 1GB</h2>
 <div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
@@ -919,7 +921,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://console.datascale.kr/signup" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="servitro-epyc-1gb-frankfurt-yearly">
 <div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
 <h2>EPYC $1 Server Frankfurt 1GB</h2>
 <div class="price"><span class="amount">$12.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
@@ -933,7 +935,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="servitro-virtual1-epyc-4gb-frankfurt-yearly">
 <div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
 <h2>Virtual-1 EPYC Frankfurt 4GB</h2>
 <div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
@@ -947,7 +949,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
 <a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="hostus-1gb-kvm-8-cities-yearly">
 <div class="card-top"><span class="provider">HostUS</span><time>2026-11-28</time></div>
 <h2>1GB KVM VPS in 8 Cities Worldwide</h2>
 <div class="price"><span class="amount">$18.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
@@ -961,7 +963,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://my.hostus.us/store/2026-black-friday-end-of-year-specials" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="rackgenius-4gb-value-kvm-michigan-monthly">
 <div class="card-top"><span class="provider">RackGenius</span><time>2026-11-28</time></div>
 <h2>4GB Value KVM VPS in Michigan</h2>
 <div class="price"><span class="amount">$4.38</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.38/mo</span></div>
@@ -975,7 +977,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <div class="promo"><span>Code <strong>RGLET35M26</strong></span><button type="button" onclick="copyCode('RGLET35M26',this)">Copy</button></div>
 <a class="cta" href="https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="paradise-hosting-custom-kvm-buffalo-1gb">
 <div class="card-top"><span class="provider">Paradise Hosting</span><time>2026-11-28</time></div>
 <h2>Custom KVM VPS Buffalo 1GB</h2>
 <div class="price"><span class="amount">$2.75</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.75/mo</span></div>
@@ -989,7 +991,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 <a class="cta" href="https://paradisehosting.xyz/vps/build" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
 </article>
-<article class="card">
+<article class="card" id="svr4u-standard-a1-2gb-monthly">
 <div class="card-top"><span class="provider">SVR4U</span><time>2026-11-28</time></div>
 <h2>Standard A1 KVM VPS 2GB</h2>
 <div class="price"><span class="amount">$3.15</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.15/mo</span></div>
@@ -1075,9 +1077,10 @@ function fallbackCopy(code, done){
     document.execCommand('copy'); document.body.removeChild(ta); done();
   } catch(e){}
 }
-function cardHtml(d){
+function cardHtml(d, idPrefix){
+  const cardId = escapeHtml((idPrefix || '') + (d.id || ''));
   const hasPromo = d.promo_code && d.promo_code !== 'N/A';
-  return `<article class="card">
+  return `<article class="card" id="${cardId}">
 <div class="card-top"><span class="provider">${escapeHtml(d.provider)}</span><time>${escapeHtml(d.source_date)}</time></div>
 <h2>${escapeHtml(d.title)}</h2>
 <div class="price"><span class="amount">$${Number(d.price_usd).toFixed(2)}</span><span class="cycle">${T().cycle(d.billing_cycle)}</span><span class="permo">${T().perMo(perMonth(d).toFixed(2))}</span></div>
@@ -1107,10 +1110,10 @@ function renderDeals(){
   else if (sort === 'value_asc') list.sort((a,b) => valuePerGB(a) - valuePerGB(b));
   else list.sort((a,b) => String(b.source_date || '').localeCompare(String(a.source_date || '')));
   $('statusText').textContent = T().showing(list.length);
-  $('dealsGrid').innerHTML = list.length ? list.map(cardHtml).join('') : `<div class="empty">${T().empty}</div>`;
+  $('dealsGrid').innerHTML = list.length ? list.map(d => cardHtml(d)).join('') : `<div class="empty">${T().empty}</div>`;
   const prem = allDeals.filter(d => { const m = String(d.ram).match(/([\d.]+)\s*GB/i); return m && parseFloat(m[1]) >= 4; })
     .sort((a, b) => perMonth(a) - perMonth(b));
-  $('premiumGrid').innerHTML = prem.map(cardHtml).join('');
+  $('premiumGrid').innerHTML = prem.map(d => cardHtml(d, 'premium-')).join('');
 }
 async function loadDeals(){
   try {
@@ -1125,6 +1128,7 @@ async function loadDeals(){
       $('statLowest').textContent = '$' + Math.min(...allDeals.map(perMonth)).toFixed(2) + '/mo';
     }
     renderDeals();
+    scrollToHash();
   } catch (e) { /* pre-rendered cards stay visible */ }
 }
 $('searchInput').addEventListener('input', renderDeals);
@@ -1137,6 +1141,13 @@ document.querySelectorAll('#chips .chip').forEach(chip => chip.addEventListener(
   $('searchInput').value = chip.dataset.q || '';
   renderDeals();
 }));
+function scrollToHash(){
+  if (!location.hash || location.hash.length < 2) return;
+  let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch(e){ id = location.hash.slice(1); }
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange', scrollToHash);
 applyLang();
 loadDeals();
 </script>
