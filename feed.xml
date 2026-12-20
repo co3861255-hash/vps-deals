@@ -6,7 +6,7 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>Hostodo EPYC-2G1C32GN KVM VPS — $3.50/month</title>
       <link>https://hostodo.com/nvme-kvm</link>
@@ -279,34 +279,6 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#servitro-virtual1-epyc-4gb-frankfurt-yearly</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>CPU: 1 vCore AMD EPYC 7443P · RAM: 4 GB DDR4 · Storage: 25 GB SSD · Bandwidth: 1 TB Traffic · Location: Frankfurt, Germany · Promo code: S8KQX51KF6</description>
-    </item>
-    <item>
-      <title>HostUS 1GB KVM VPS in 8 Cities Worldwide — $18.00/year</title>
-      <link>https://my.hostus.us/store/2026-black-friday-end-of-year-specials</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostus-1gb-kvm-8-cities-yearly</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1x vCPU · RAM: 1GB RAM · Storage: 20GB NVMe · Bandwidth: 1TB transfer · Location: Atlanta, Dallas, Los Angeles, Washington D.C., London, Amsterdam, Hong Kong, Singapore</description>
-    </item>
-    <item>
-      <title>RackGenius 4GB Value KVM VPS in Michigan — $4.38/month</title>
-      <link>https://my.rackgenius.com/store/value-kvm-vps-michigan/4gb-value-kvm-vps</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#rackgenius-4gb-value-kvm-michigan-monthly</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU (shared, AMD EPYC / Intel Xeon) · RAM: 4GB DDR4 ECC RAM · Storage: 50GB SSD · Bandwidth: 3TB transfer · Location: Grand Rapids, MI or Detroit, MI · Promo code: RGLET35M26</description>
-    </item>
-    <item>
-      <title>Paradise Hosting Custom KVM VPS Buffalo 1GB — $2.75/month</title>
-      <link>https://paradisehosting.xyz/vps/build</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#paradise-hosting-custom-kvm-buffalo-1gb</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCore · RAM: 1 GB · Storage: 10 GB NVMe · Bandwidth: 20 TB Monthly Transfer · Location: Buffalo, NY</description>
-    </item>
-    <item>
-      <title>SVR4U Standard A1 KVM VPS 2GB — $3.15/month</title>
-      <link>https://billing.svr4u.com/vps.php</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#svr4u-standard-a1-2gb-monthly</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU · RAM: 2GB · Storage: 20GB · Bandwidth: 1TB · Location: Malaysia / USA Oregon · Promo code: SEGSJ1ZL0Z</description>
     </item>
   </channel>
 </rss>
