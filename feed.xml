@@ -6,7 +6,42 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Godlike.Host Nitro 1 EPYC KVM VPS 2GB (first month) — $2.00/month</title>
+      <link>https://godlike.host/letoffer</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-nitro1-epyc-2gb-first-month</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU (AMD EPYC 75F3) · RAM: 2 GB · Storage: 30 GB NVMe · Bandwidth: 5 TB outbound @ 1 Gbps · Location: Los Angeles, US East or Netherlands · Promo code: LEB50</description>
+    </item>
+    <item>
+      <title>Godlike.Host Nitro 2 EPYC KVM VPS 4GB (first month) — $4.00/month</title>
+      <link>https://godlike.host/letoffer</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-nitro2-epyc-4gb-first-month</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU (AMD EPYC 75F3) · RAM: 4 GB · Storage: 50 GB NVMe · Bandwidth: 5 TB outbound @ 1 Gbps · Location: Los Angeles, US East or Netherlands · Promo code: LEB50</description>
+    </item>
+    <item>
+      <title>Godlike.Host Ultra 1 Ryzen KVM VPS 2GB (first month) — $2.50/month</title>
+      <link>https://godlike.host/letoffer</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-ultra1-ryzen-2gb-first-month</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU (AMD Ryzen 9 9950X3D) · RAM: 2 GB · Storage: 30 GB NVMe · Bandwidth: 5 TB outbound @ 1 Gbps · Location: Los Angeles, US East or Netherlands · Promo code: LEB50</description>
+    </item>
+    <item>
+      <title>Godlike.Host Ultra 2 Ryzen KVM VPS 4GB (first month) — $5.00/month</title>
+      <link>https://godlike.host/letoffer</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-ultra2-ryzen-4gb-first-month</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU (AMD Ryzen 9 9950X3D) · RAM: 4 GB · Storage: 50 GB NVMe · Bandwidth: 5 TB outbound @ 1 Gbps · Location: Los Angeles, US East or Netherlands · Promo code: LEB50</description>
+    </item>
+    <item>
+      <title>LiveTerminal.ai Ryzen VPS 4GB Helsinki (free first 12 months) — $4.99/month</title>
+      <link>https://liveterminal.ai/</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#liveterminal-ryzen-4gb-helsinki-monthly</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU (AMD Ryzen 9 7950X3D, shared) · RAM: 4 GB DDR5 · Storage: 15 GB NVMe · Bandwidth: No monthly cap @ 1 Gbit/s shared · Location: Helsinki, Finland</description>
+    </item>
     <item>
       <title>Hostodo EPYC-2G1C32GN KVM VPS — $3.50/month</title>
       <link>https://hostodo.com/nvme-kvm</link>
