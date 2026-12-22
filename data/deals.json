@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "deals": [
+    {
+      "id": "hostmayo-kvm-1gb-unmetered-monthly",
+      "provider": "HostMayo",
+      "title": "KVM VPS 1GB Unmetered 1Gbit",
+      "price_usd": 4.0,
+      "billing_cycle": "Monthly",
+      "cpu": "1 CPU (Intel Xeon)",
+      "ram": "1 GB",
+      "storage": "20 GB RAID-10 SSD",
+      "bandwidth": "Unmetered @ 1Gbit port (fair use)",
+      "location": "Kansas or Utah, US or Netherlands",
+      "promo_code": "lifetime",
+      "deal_url": "https://hostmayo.com/members/order.php?step=2&productGroup=14&product=775&paymentterm=1",
+      "source_date": "2026-12-22"
+    },
+    {
+      "id": "hostmayo-kvm-1gb-10gbps-kansas-monthly",
+      "provider": "HostMayo",
+      "title": "KVM-1GB 10Gbps VPS Kansas",
+      "price_usd": 4.0,
+      "billing_cycle": "Monthly",
+      "cpu": "1 CPU (Dual Xeon Gold 6138 node)",
+      "ram": "1 GB",
+      "storage": "20 GB RAID-10 SSD",
+      "bandwidth": "2 TB @ 10Gbps port",
+      "location": "Kansas, US",
+      "promo_code": "lifetime",
+      "deal_url": "https://hostmayo.com/members/order.php?step=2&product=766&paymentterm=1",
+      "source_date": "2026-12-22"
+    },
+    {
+      "id": "alexhost-vps-finland-4gb-monthly",
+      "provider": "Alexhost",
+      "title": "VPS Finland 4GB (Christmas offer)",
+      "price_usd": 9.74,
+      "billing_cycle": "Monthly",
+      "cpu": "2 vCores",
+      "ram": "4 GB DDR4",
+      "storage": "40 GB NVMe",
+      "bandwidth": "1Gbps",
+      "location": "Finland",
+      "promo_code": "Skills",
+      "deal_url": "https://alexhost.com/vps/vps-europe/vps-finland/",
+      "source_date": "2026-12-21"
+    },
     {
       "id": "godlike-nitro1-epyc-2gb-first-month",
       "provider": "Godlike.Host",

@@ -6,7 +6,28 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>HostMayo KVM VPS 1GB Unmetered 1Gbit — $4.00/month</title>
+      <link>https://hostmayo.com/members/order.php?step=2&amp;productGroup=14&amp;product=775&amp;paymentterm=1</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostmayo-kvm-1gb-unmetered-monthly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 CPU (Intel Xeon) · RAM: 1 GB · Storage: 20 GB RAID-10 SSD · Bandwidth: Unmetered @ 1Gbit port (fair use) · Location: Kansas or Utah, US or Netherlands · Promo code: lifetime</description>
+    </item>
+    <item>
+      <title>HostMayo KVM-1GB 10Gbps VPS Kansas — $4.00/month</title>
+      <link>https://hostmayo.com/members/order.php?step=2&amp;product=766&amp;paymentterm=1</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostmayo-kvm-1gb-10gbps-kansas-monthly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 CPU (Dual Xeon Gold 6138 node) · RAM: 1 GB · Storage: 20 GB RAID-10 SSD · Bandwidth: 2 TB @ 10Gbps port · Location: Kansas, US · Promo code: lifetime</description>
+    </item>
+    <item>
+      <title>Alexhost VPS Finland 4GB (Christmas offer) — $9.74/month</title>
+      <link>https://alexhost.com/vps/vps-europe/vps-finland/</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#alexhost-vps-finland-4gb-monthly</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCores · RAM: 4 GB DDR4 · Storage: 40 GB NVMe · Bandwidth: 1Gbps · Location: Finland · Promo code: Skills</description>
+    </item>
     <item>
       <title>Godlike.Host Nitro 1 EPYC KVM VPS 2GB (first month) — $2.00/month</title>
       <link>https://godlike.host/letoffer</link>
