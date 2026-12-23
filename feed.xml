@@ -6,7 +6,42 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Epiture Korea KVM VPS 1GB (first 10 orders $12/yr) — $20.00/year</title>
+      <link>https://portal.epiture.net/promo</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#epiture-korea-kvm-1gb-yearly</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU (Intel Xeon Platinum 8268) · RAM: 1 GB · Storage: 16 GB NVMe · Bandwidth: 128 GB/month transfer, 1 Gbps port · Location: Seoul, South Korea · Promo code: 2026CHRISTMAS-LET-A</description>
+    </item>
+    <item>
+      <title>Epiture Korea BGP VPS 1GB (downstream BGP allowed) — $4.40/month</title>
+      <link>https://portal.epiture.net/promo</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#epiture-korea-bgp-vps-1gb-monthly</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU (Intel Xeon Platinum 8268) · RAM: 1 GB · Storage: 16 GB NVMe · Bandwidth: 128 GB/month transfer, 1 Gbps port · Location: Seoul, South Korea · Promo code: 2026CHRISTMAS-LET-B</description>
+    </item>
+    <item>
+      <title>SmokyHosts IPv6 Only Mini VPS 1GB Kansas — $11.11/year</title>
+      <link>https://members.smokyhosts.com/cart.php?a=add&amp;pid=105&amp;billingcycle=annually</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#smokyhosts-ipv6-mini-1gb-kansas-yearly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU · RAM: 1 GB · Storage: 10 GB SSD · Bandwidth: 500 GB (double to 1 TB by posting order ID), 1Gbps · Location: Kansas, US · Promo code: 1111</description>
+    </item>
+    <item>
+      <title>SmokyHosts IPv6 Only Size M VPS 4GB Kansas — $21.40/year</title>
+      <link>https://members.smokyhosts.com/cart.php?a=add&amp;pid=107&amp;billingcycle=annually</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#smokyhosts-ipv6-size-m-4gb-kansas-yearly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU · RAM: 4 GB · Storage: 80 GB SSD · Bandwidth: 1 TB (double to 2 TB by posting order ID), 1Gbps · Location: Kansas, US · Promo code: ipv6-70off</description>
+    </item>
+    <item>
+      <title>VpsLayer LET-5 KVM VPS 8GB Amsterdam (EUR 54.99/yr) — $63.17/year</title>
+      <link>https://www.vpslayer.net/dashboard/vps/order/let-5</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#vpslayer-let-5-8gb-amsterdam-yearly</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 4 Cores · RAM: 8 GB · Storage: 60 GB NVMe · Bandwidth: Unlimited Fair Use, 1 Gbps Shared · Location: Amsterdam, Netherlands</description>
+    </item>
     <item>
       <title>HostMayo KVM VPS 1GB Unmetered 1Gbit — $4.00/month</title>
       <link>https://hostmayo.com/members/order.php?step=2&amp;productGroup=14&amp;product=775&amp;paymentterm=1</link>
@@ -321,20 +356,6 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#datascale-nano-epyc-seoul-1gb</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <description>CPU: 1 vCPU AMD EPYC · RAM: 1 GB · Storage: 25 GB SSD · Bandwidth: 500 GB traffic · Location: Seoul, South Korea</description>
-    </item>
-    <item>
-      <title>Servitro EPYC $1 Server Frankfurt 1GB — $12.00/year</title>
-      <link>https://my.servitro.com/store/virtual-servers/usd1-server</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#servitro-epyc-1gb-frankfurt-yearly</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCore · RAM: 1 GB DDR4 · Storage: 10 GB SSD · Bandwidth: 1 TB Traffic · Location: Frankfurt, Germany</description>
-    </item>
-    <item>
-      <title>Servitro Virtual-1 EPYC Frankfurt 4GB — $20.00/year</title>
-      <link>https://my.servitro.com/store/virtual-servers/virtual-1</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#servitro-virtual1-epyc-4gb-frankfurt-yearly</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCore AMD EPYC 7443P · RAM: 4 GB DDR4 · Storage: 25 GB SSD · Bandwidth: 1 TB Traffic · Location: Frankfurt, Germany · Promo code: S8KQX51KF6</description>
     </item>
   </channel>
 </rss>
