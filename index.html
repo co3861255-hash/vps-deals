@@ -29,7 +29,7 @@
 *{box-sizing:border-box;margin:0}
 body{background:radial-gradient(1100px 500px at 50% -120px,rgba(45,212,191,.14),transparent 60%),var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 a{color:inherit}
-.wrap{max-width:1180px;width:100%;margin:0 auto;padding:0 20px}
+.wrap{max-width:1240px;width:100%;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(7,11,18,.78);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
 .logo{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.02em;font-size:18px}
@@ -52,7 +52,6 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rg
 .section-head{margin:34px 0 4px}
 .section-head h2{font-size:clamp(24px,4vw,34px);margin:0;letter-spacing:-.02em}
 .section-head p{color:var(--muted);margin:6px 0 0}
-.premium .card{border-color:rgba(45,212,191,.35)}
 .all-head{margin-top:40px}
 .toolbar{position:sticky;top:63px;z-index:15;background:rgba(13,20,32,.92);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:14px;margin:18px 0 14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .controls{display:flex;gap:10px;flex-wrap:wrap}
@@ -65,32 +64,54 @@ select{background:var(--bg);border:1px solid var(--line);color:var(--text);borde
 .chip{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:6px 13px;font-size:13px;cursor:pointer;transition:.15s}
 .chip:hover{color:var(--text);border-color:var(--teal2)}
 .chip.active{background:rgba(45,212,191,.14);color:var(--teal);border-color:var(--teal2)}
-#statusText{color:var(--muted);font-size:13.5px;margin:16px 2px 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;padding-bottom:56px}
-.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s,box-shadow .18s}
-.card:hover{transform:translateY(-3px);border-color:rgba(45,212,191,.45);box-shadow:0 20px 44px rgba(0,0,0,.42)}
-.card{scroll-margin-top:150px}
-.card:target{border-color:var(--teal);box-shadow:0 0 0 2px rgba(45,212,191,.55),0 20px 44px rgba(0,0,0,.42)}
-.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
-.provider{color:var(--teal);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.25);font-size:11.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
-.card-top time{color:var(--faint);font-size:12px}
-.card h2{font-size:17.5px;line-height:1.35;letter-spacing:-.015em;font-weight:700;min-height:47px}
-.price{display:flex;align-items:baseline;gap:7px;margin:12px 0 16px;flex-wrap:wrap}
-.amount{font-size:34px;font-weight:800;letter-spacing:-.03em}
-.cycle{color:var(--muted);font-size:13.5px}
-.permo{margin-left:auto;color:var(--teal);background:rgba(45,212,191,.1);font-size:12.5px;font-weight:650;padding:4px 9px;border-radius:999px}
-.specs{display:grid;grid-template-columns:1fr 1fr;gap:11px 16px;border-top:1px solid var(--line);padding-top:15px;margin-bottom:18px;font-size:13px}
-.specs dt{color:var(--faint);font-size:11px;text-transform:uppercase;letter-spacing:.09em;margin-bottom:2px}
-.specs dd{font-weight:600;color:#cbd8ea;overflow-wrap:anywhere}
-.specs .wide{grid-column:1/-1}
-.promo{display:flex;justify-content:space-between;align-items:center;background:rgba(251,191,36,.08);border:1px dashed rgba(251,191,36,.4);color:var(--amber);border-radius:12px;padding:9px 12px;font-size:13px;margin-bottom:12px}
-.promo button{background:none;border:0;color:var(--amber);font-weight:700;cursor:pointer;font-size:13px}
-.cta{margin-top:auto;display:block;text-align:center;text-decoration:none;background:linear-gradient(90deg,var(--teal2),#0891b2);color:#ecfeff;font-weight:700;font-size:14.5px;padding:12px;border-radius:12px;transition:.15s}
+#statusText{color:var(--muted);font-size:13.5px}
+.status-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 2px 14px}
+.checked{font-size:13px;color:var(--muted);border:1px solid rgba(45,212,191,.35);background:rgba(45,212,191,.08);padding:6px 13px;border-radius:999px;white-space:nowrap}
+.checked b{color:var(--teal);font-weight:700}
+.section-head h2{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.count-badge{font-size:13px;font-weight:700;color:var(--teal);background:rgba(45,212,191,.12);border:1px solid rgba(45,212,191,.35);border-radius:999px;padding:3px 12px;letter-spacing:0}
+.table-head,.card{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1.25fr) minmax(0,.75fr) minmax(0,1.05fr) minmax(0,1fr) minmax(0,1.05fr) 104px;gap:14px;align-items:center}
+.table-head{margin-top:16px;padding:10px 16px;background:var(--panel2);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;color:var(--faint);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.09em}
+.table-head .th-buy{text-align:center}
+.grid{display:block;border:1px solid var(--line);border-radius:0 0 16px 16px;overflow:hidden;background:var(--panel);margin-bottom:18px}
+#dealsGrid{margin-bottom:56px}
+.card{padding:13px 16px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(17,26,41,.55),rgba(13,20,32,.55));transition:background .15s;scroll-margin-top:150px}
+.card:last-child{border-bottom:0}
+.card:hover{background:rgba(45,212,191,.06)}
+.card:target{background:rgba(45,212,191,.13);box-shadow:inset 0 0 0 2px rgba(45,212,191,.65)}
+.premium .card{box-shadow:inset 3px 0 0 rgba(45,212,191,.45)}
+.premium .card:target{box-shadow:inset 3px 0 0 var(--teal),inset 0 0 0 2px rgba(45,212,191,.65)}
+.cell{min-width:0}
+.plan-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.provider{color:var(--teal);background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.25);font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+.badge{display:inline-flex;align-items:center;gap:5px;color:#4ade80;background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.3);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:#4ade80}
+.plan-top time{color:var(--faint);font-size:12px}
+.card h2{font-size:15.5px;line-height:1.35;letter-spacing:-.01em;font-weight:700;overflow-wrap:anywhere}
+.loc{color:var(--muted);font-size:12.5px;margin-top:3px;overflow-wrap:anywhere}
+.spec-label{display:none}
+.spec-value{display:block;font-size:13px;font-weight:600;color:#cbd8ea;overflow-wrap:anywhere}
+.price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.amount{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.cycle{color:var(--muted);font-size:12.5px}
+.permo{color:var(--teal);background:rgba(45,212,191,.1);font-size:12px;font-weight:650;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.promo{display:flex;justify-content:space-between;align-items:center;gap:8px;background:rgba(251,191,36,.08);border:1px dashed rgba(251,191,36,.4);color:var(--amber);border-radius:10px;padding:6px 10px;font-size:12.5px;margin-top:8px;overflow-wrap:anywhere}
+.promo button{background:none;border:0;color:var(--amber);font-weight:700;cursor:pointer;font-size:12.5px;flex:none}
+.cta{display:block;text-align:center;text-decoration:none;background:linear-gradient(90deg,var(--teal2),#0891b2);color:#ecfeff;font-weight:700;font-size:14px;padding:10px 8px;border-radius:11px;transition:.15s;white-space:nowrap}
 .cta:hover{filter:brightness(1.12)}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:20px;padding:56px 20px}
+.empty{text-align:center;color:var(--muted);padding:48px 20px}
 footer{margin-top:auto;border-top:1px solid var(--line);color:var(--faint);font-size:13px;padding:26px 0 34px}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:640px){.hero{padding-top:38px}.toolbar{top:61px}.grid{grid-template-columns:1fr}.updated{display:none}}
+@media(max-width:900px){.table-head,.card{grid-template-columns:minmax(0,2fr) minmax(0,1.1fr) minmax(0,.7fr) minmax(0,.95fr) minmax(0,.9fr) minmax(0,1fr) 92px;gap:10px;padding-left:12px;padding-right:12px}.spec-value{font-size:12.5px}.amount{font-size:19px}}
+@media(max-width:640px){.hero{padding-top:38px}.toolbar{top:61px}.updated{display:none}.logo{font-size:16px}.lang-btn{padding:8px 12px;font-size:13.5px;min-height:40px}
+.table-head{display:none}.grid{border-radius:16px}
+.card{grid-template-columns:1fr 1fr;gap:12px 16px;padding:16px}
+.plan-cell{grid-column:1/-1}
+.spec-label{display:block;color:var(--faint);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;margin-bottom:2px}
+.spec-value{font-size:13.5px}
+.price-cell{align-self:center}.amount{font-size:24px}
+.buy-cell{align-self:center}.cta{padding:13px 8px;font-size:15px}
+.status-row{margin-bottom:12px}}
 </style>
 </head>
 <body>
@@ -113,320 +134,255 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 </div>
 </section>
 <section class="premium" id="premium">
-<div class="section-head"><h2 data-i18n="premiumTitle">⭐ Premium picks — bigger servers, still cheap</h2>
+<div class="section-head"><h2><span data-i18n="premiumTitle">⭐ Premium picks — bigger servers, still cheap</span><span class="count-badge" id="premiumCount">22</span></h2>
 <p data-i18n="premiumSub">4GB+ RAM machines that punch above their price. Same daily checks, higher tier.</p></div>
-<div id="premiumGrid" class="grid" style="margin-top:16px">
-<article class="card" id="premium-servitro-virtual1-epyc-4gb-frankfurt-yearly">
-<div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
-<h2>Virtual-1 EPYC Frankfurt 4GB</h2>
-<div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore AMD EPYC 7443P</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>25 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>1 TB Traffic</dd></div>
-<div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
-<a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<div class="table-head" aria-hidden="true"><span data-i18n="plan">Plan / Provider</span><span data-i18n="cpu">CPU</span><span data-i18n="ram">RAM</span><span data-i18n="storage">Storage</span><span data-i18n="bandwidth">Bandwidth</span><span data-i18n="price">Price</span><span class="th-buy" data-i18n="buy">Buy</span></div>
+<div id="premiumGrid" class="grid">
+<article class="card deal-row" id="premium-servitro-virtual1-epyc-4gb-frankfurt-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Servitro</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-02</time></div>
+<h2>Virtual-1 EPYC Frankfurt 4GB</h2><div class="loc">Frankfurt, Germany</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore AMD EPYC 7443P</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">25 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1 TB Traffic</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
+<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-vpsnerds-cloud-giver-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Giver VPS</h2>
-<div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>100 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-vpsnerds-cloud-giver-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Giver VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-vpsnerds-cloud-geek-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Geek VPS</h2>
-<div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>256 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-vpsnerds-cloud-geek-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Geek VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">256 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-enderhost-ny-budget-kvm-4gb-yearly">
-<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
-<h2>NY Budget KVM VPS 4GB Yearly</h2>
-<div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-enderhost-ny-budget-kvm-4gb-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">EnderHost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Yearly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores, Dual Intel Xeon E5-2699 v4</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
+<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-natvps-lxc-nat-4g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-4G NAT VPS Vilnius</h2>
-<div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores (AMD Ryzen 9 5950X)</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>50 GB RAID 1 NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>4 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-natvps-lxc-nat-4g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-4G NAT VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores (AMD Ryzen 9 5950X)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB RAID 1 NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">4 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-centrixnodes-4gb-buffalo-yearly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 4GB Buffalo Yearly</h2>
-<div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-centrixnodes-4gb-buffalo-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Yearly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-enderhost-ny-budget-kvm-4gb-monthly">
-<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
-<h2>NY Budget KVM VPS 4GB Monthly</h2>
-<div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-enderhost-ny-budget-kvm-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">EnderHost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores, Dual Intel Xeon E5-2699 v4</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
+<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-natvps-kvm-nat-4g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2>
-<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 KVM vCores (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4 ECC RAM</dd></div>
-<div><dt>Storage</dt><dd>30 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-natvps-kvm-nat-4g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 KVM vCores (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4 ECC RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-centrixnodes-4gb-buffalo-monthly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 4GB Buffalo Monthly</h2>
-<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-centrixnodes-4gb-buffalo-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-godlike-nitro2-epyc-4gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Nitro 2 EPYC KVM VPS 4GB (first month)</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC 75F3)</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>50 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-godlike-nitro2-epyc-4gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Nitro 2 EPYC KVM VPS 4GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC 75F3)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-cubepath-spot-4gb-monthly">
-<div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
-<h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2>
-<div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</dd></div>
-</dl>
-
-<a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-cubepath-spot-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CubePath</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2><div class="loc">Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-liveterminal-ryzen-4gb-helsinki-monthly">
-<div class="card-top"><span class="provider">LiveTerminal.ai</span><time>2026-12-20</time></div>
-<h2>Ryzen VPS 4GB Helsinki (free first 12 months)</h2>
-<div class="price"><span class="amount">$4.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD Ryzen 9 7950X3D, shared)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR5</dd></div>
-<div><dt>Storage</dt><dd>15 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>No monthly cap @ 1 Gbit/s shared</dd></div>
-<div class="wide"><dt>Location</dt><dd>Helsinki, Finland</dd></div>
-</dl>
-
-<a class="cta" href="https://liveterminal.ai/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-liveterminal-ryzen-4gb-helsinki-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">LiveTerminal.ai</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-20</time></div>
+<h2>Ryzen VPS 4GB Helsinki (free first 12 months)</h2><div class="loc">Helsinki, Finland</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD Ryzen 9 7950X3D, shared)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR5</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">15 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">No monthly cap @ 1 Gbit/s shared</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://liveterminal.ai/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-racknerd-4gb-kvm-north-america-yearly">
-<div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
-<h2>4GB KVM VPS in North America</h2>
-<div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>60 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>10 TB Monthly Transfer</dd></div>
-<div class="wide"><dt>Location</dt><dd>Multiple locations, North America</dd></div>
-</dl>
-
-<a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-racknerd-4gb-kvm-north-america-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">RackNerd</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-16</time></div>
+<h2>4GB KVM VPS in North America</h2><div class="loc">Multiple locations, North America</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">60 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">10 TB Monthly Transfer</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-godlike-ultra2-ryzen-4gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Ultra 2 Ryzen KVM VPS 4GB (first month)</h2>
-<div class="price"><span class="amount">$5.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD Ryzen 9 9950X3D)</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>50 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-godlike-ultra2-ryzen-4gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Ultra 2 Ryzen KVM VPS 4GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD Ryzen 9 9950X3D)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$5.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.00/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-natvps-lxc-nat-8g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-8G NAT VPS Vilnius</h2>
-<div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCores (AMD Ryzen 9 5950X)</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>90 GB RAID 1 NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>6 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-natvps-lxc-nat-8g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-8G NAT VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCores (AMD Ryzen 9 5950X)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">90 GB RAID 1 NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">6 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-hostodo-epyc-4g-monthly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-4G2C64GN KVM VPS</h2>
-<div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>64 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-hostodo-epyc-4g-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-4G2C64GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">64 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-centrixnodes-8gb-buffalo-monthly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 8GB Buffalo Monthly</h2>
-<div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>8GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>160GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-centrixnodes-8gb-buffalo-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 8GB Buffalo Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">160GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-cubepath-spot-8gb-monthly">
-<div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
-<h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2>
-<div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU</dd></div>
-<div><dt>RAM</dt><dd>8 GB</dd></div>
-<div><dt>Storage</dt><dd>100 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>10 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</dd></div>
-</dl>
-
-<a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-cubepath-spot-8gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CubePath</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2><div class="loc">Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">10 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-vds-net-nl-vps-2-monthly">
-<div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
-<h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2>
-<div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4 RAM</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB/mo @ up to 10 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Amsterdam, Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
-<a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-vds-net-nl-vps-2-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VDS.net</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2><div class="loc">Amsterdam, Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4 RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB/mo @ up to 10 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
+<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-hostodo-epyc-8g-monthly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-8G3C128GN KVM VPS</h2>
-<div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>128 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>6 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-hostodo-epyc-8g-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-8G3C128GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">128 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">6 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-alexhost-vps-finland-4gb-monthly">
-<div class="card-top"><span class="provider">Alexhost</span><time>2026-12-21</time></div>
-<h2>VPS Finland 4GB (Christmas offer)</h2>
-<div class="price"><span class="amount">$9.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.74/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>40 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>1Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Finland</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>Skills</strong></span><button type="button" onclick="copyCode('Skills',this)">Copy</button></div>
-<a class="cta" href="https://alexhost.com/vps/vps-europe/vps-finland/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-alexhost-vps-finland-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Alexhost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>VPS Finland 4GB (Christmas offer)</h2><div class="loc">Finland</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">40 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.74/mo</span></div>
+<div class="promo"><span>Code <strong>Skills</strong></span><button type="button" onclick="copyCode('Skills',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://alexhost.com/vps/vps-europe/vps-finland/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="premium-xhosts-xmas-gold-16gb-monthly">
-<div class="card-top"><span class="provider">xHosts</span><time>2026-12-15</time></div>
-<h2>Xmas Gold Special 16GB VPS</h2>
-<div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4vCore - Gold CU</dd></div>
-<div><dt>RAM</dt><dd>16GB Ram</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD Storage</dd></div>
-<div><dt>Bandwidth</dt><dd>Unmetered Bandwidth @ 1G</dd></div>
-<div class="wide"><dt>Location</dt><dd>Maidenhead, United Kingdom</dd></div>
-</dl>
-
-<a class="cta" href="https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="premium-xhosts-xmas-gold-16gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">xHosts</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Xmas Gold Special 16GB VPS</h2><div class="loc">Maidenhead, United Kingdom</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4vCore - Gold CU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">16GB Ram</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD Storage</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">Unmetered Bandwidth @ 1G</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
 </div>
 </section>
-<div class="section-head all-head"><h2 data-i18n="allTitle">All budget deals</h2></div>
+<div class="section-head all-head"><h2><span data-i18n="allTitle">All budget deals</span><span class="count-badge" id="allCount">47</span></h2></div>
 <div class="toolbar">
 <div class="controls">
 <label class="search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8fa3bd" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="searchInput" type="text" placeholder="Search provider, location, NVMe, RAM…" autocomplete="off" /></label>
@@ -443,665 +399,525 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 <button type="button" class="chip" data-max="15" data-i18n="under15">Under $15/year</button>
 </div>
 </div>
-<div id="statusText">Showing 47 active deals</div>
+<div class="status-row"><div id="statusText">Showing 47 active deals</div><div class="checked"><span data-i18n="lastChecked">Last checked</span> <b id="updatedAt2">2026-12-22</b></div></div>
+<div class="table-head" aria-hidden="true"><span data-i18n="plan">Plan / Provider</span><span data-i18n="cpu">CPU</span><span data-i18n="ram">RAM</span><span data-i18n="storage">Storage</span><span data-i18n="bandwidth">Bandwidth</span><span data-i18n="price">Price</span><span class="th-buy" data-i18n="buy">Buy</span></div>
 <div id="dealsGrid" class="grid">
-<article class="card" id="hostmayo-kvm-1gb-unmetered-monthly">
-<div class="card-top"><span class="provider">HostMayo</span><time>2026-12-22</time></div>
-<h2>KVM VPS 1GB Unmetered 1Gbit</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 CPU (Intel Xeon)</dd></div>
-<div><dt>RAM</dt><dd>1 GB</dd></div>
-<div><dt>Storage</dt><dd>20 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>Unmetered @ 1Gbit port (fair use)</dd></div>
-<div class="wide"><dt>Location</dt><dd>Kansas or Utah, US or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>lifetime</strong></span><button type="button" onclick="copyCode('lifetime',this)">Copy</button></div>
-<a class="cta" href="https://hostmayo.com/members/order.php?step=2&amp;productGroup=14&amp;product=775&amp;paymentterm=1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostmayo-kvm-1gb-unmetered-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">HostMayo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-22</time></div>
+<h2>KVM VPS 1GB Unmetered 1Gbit</h2><div class="loc">Kansas or Utah, US or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 CPU (Intel Xeon)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">Unmetered @ 1Gbit port (fair use)</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+<div class="promo"><span>Code <strong>lifetime</strong></span><button type="button" onclick="copyCode('lifetime',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://hostmayo.com/members/order.php?step=2&amp;productGroup=14&amp;product=775&amp;paymentterm=1" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="hostmayo-kvm-1gb-10gbps-kansas-monthly">
-<div class="card-top"><span class="provider">HostMayo</span><time>2026-12-22</time></div>
-<h2>KVM-1GB 10Gbps VPS Kansas</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 CPU (Dual Xeon Gold 6138 node)</dd></div>
-<div><dt>RAM</dt><dd>1 GB</dd></div>
-<div><dt>Storage</dt><dd>20 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB @ 10Gbps port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Kansas, US</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>lifetime</strong></span><button type="button" onclick="copyCode('lifetime',this)">Copy</button></div>
-<a class="cta" href="https://hostmayo.com/members/order.php?step=2&amp;product=766&amp;paymentterm=1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostmayo-kvm-1gb-10gbps-kansas-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">HostMayo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-22</time></div>
+<h2>KVM-1GB 10Gbps VPS Kansas</h2><div class="loc">Kansas, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 CPU (Dual Xeon Gold 6138 node)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB @ 10Gbps port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+<div class="promo"><span>Code <strong>lifetime</strong></span><button type="button" onclick="copyCode('lifetime',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://hostmayo.com/members/order.php?step=2&amp;product=766&amp;paymentterm=1" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="alexhost-vps-finland-4gb-monthly">
-<div class="card-top"><span class="provider">Alexhost</span><time>2026-12-21</time></div>
-<h2>VPS Finland 4GB (Christmas offer)</h2>
-<div class="price"><span class="amount">$9.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.74/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>40 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>1Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Finland</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>Skills</strong></span><button type="button" onclick="copyCode('Skills',this)">Copy</button></div>
-<a class="cta" href="https://alexhost.com/vps/vps-europe/vps-finland/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="alexhost-vps-finland-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Alexhost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>VPS Finland 4GB (Christmas offer)</h2><div class="loc">Finland</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">40 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.74/mo</span></div>
+<div class="promo"><span>Code <strong>Skills</strong></span><button type="button" onclick="copyCode('Skills',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://alexhost.com/vps/vps-europe/vps-finland/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-nitro1-epyc-2gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Nitro 1 EPYC KVM VPS 2GB (first month)</h2>
-<div class="price"><span class="amount">$2.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (AMD EPYC 75F3)</dd></div>
-<div><dt>RAM</dt><dd>2 GB</dd></div>
-<div><dt>Storage</dt><dd>30 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-nitro1-epyc-2gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Nitro 1 EPYC KVM VPS 2GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (AMD EPYC 75F3)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$2.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.00/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-nitro2-epyc-4gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Nitro 2 EPYC KVM VPS 4GB (first month)</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC 75F3)</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>50 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-nitro2-epyc-4gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Nitro 2 EPYC KVM VPS 4GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC 75F3)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-ultra1-ryzen-2gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Ultra 1 Ryzen KVM VPS 2GB (first month)</h2>
-<div class="price"><span class="amount">$2.50</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (AMD Ryzen 9 9950X3D)</dd></div>
-<div><dt>RAM</dt><dd>2 GB</dd></div>
-<div><dt>Storage</dt><dd>30 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-ultra1-ryzen-2gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Ultra 1 Ryzen KVM VPS 2GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (AMD Ryzen 9 9950X3D)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$2.50</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.50/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-ultra2-ryzen-4gb-first-month">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-21</time></div>
-<h2>Ultra 2 Ryzen KVM VPS 4GB (first month)</h2>
-<div class="price"><span class="amount">$5.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD Ryzen 9 9950X3D)</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>50 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles, US East or Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-ultra2-ryzen-4gb-first-month">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-21</time></div>
+<h2>Ultra 2 Ryzen KVM VPS 4GB (first month)</h2><div class="loc">Los Angeles, US East or Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD Ryzen 9 9950X3D)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$5.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.00/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/letoffer" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="liveterminal-ryzen-4gb-helsinki-monthly">
-<div class="card-top"><span class="provider">LiveTerminal.ai</span><time>2026-12-20</time></div>
-<h2>Ryzen VPS 4GB Helsinki (free first 12 months)</h2>
-<div class="price"><span class="amount">$4.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD Ryzen 9 7950X3D, shared)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR5</dd></div>
-<div><dt>Storage</dt><dd>15 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>No monthly cap @ 1 Gbit/s shared</dd></div>
-<div class="wide"><dt>Location</dt><dd>Helsinki, Finland</dd></div>
-</dl>
-
-<a class="cta" href="https://liveterminal.ai/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="liveterminal-ryzen-4gb-helsinki-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">LiveTerminal.ai</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-20</time></div>
+<h2>Ryzen VPS 4GB Helsinki (free first 12 months)</h2><div class="loc">Helsinki, Finland</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD Ryzen 9 7950X3D, shared)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR5</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">15 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">No monthly cap @ 1 Gbit/s shared</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://liveterminal.ai/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="hostodo-epyc-2g-monthly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-2G1C32GN KVM VPS</h2>
-<div class="price"><span class="amount">$3.50</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>2 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>32 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>4 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostodo-epyc-2g-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-2G1C32GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">32 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">4 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.50</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.50/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="hostodo-epyc-1g-yearly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-1G1C16GN KVM VPS</h2>
-<div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>1 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>20 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>3 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostodo-epyc-1g-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-1G1C16GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">3 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="hostodo-epyc-4g-monthly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-4G2C64GN KVM VPS</h2>
-<div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>64 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostodo-epyc-4g-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-4G2C64GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">64 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="hostodo-epyc-8g-monthly">
-<div class="card-top"><span class="provider">Hostodo</span><time>2026-12-18</time></div>
-<h2>EPYC-8G3C128GN KVM VPS</h2>
-<div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>128 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>6 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, Las Vegas or Detroit, US</dd></div>
-</dl>
-
-<a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="hostodo-epyc-8g-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Hostodo</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-18</time></div>
+<h2>EPYC-8G3C128GN KVM VPS</h2><div class="loc">Tampa, Las Vegas or Detroit, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">128 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">6 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://hostodo.com/nvme-kvm" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vds-net-nl-vps-1-monthly">
-<div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
-<h2>NL VPS-1 AMD EPYC VPS Amsterdam</h2>
-<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>2 GB DDR4 RAM</dd></div>
-<div><dt>Storage</dt><dd>40 GB NVMe SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB/mo @ up to 10 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Amsterdam, Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
-<a class="cta" href="https://my.vds.net/store/vps/vps-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vds-net-nl-vps-1-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VDS.net</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>NL VPS-1 AMD EPYC VPS Amsterdam</h2><div class="loc">Amsterdam, Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB DDR4 RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">40 GB NVMe SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB/mo @ up to 10 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://my.vds.net/store/vps/vps-1" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vds-net-nl-vps-2-monthly">
-<div class="card-top"><span class="provider">VDS.net</span><time>2026-12-17</time></div>
-<h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2>
-<div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (AMD EPYC)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4 RAM</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB/mo @ up to 10 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Amsterdam, Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div>
-<a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vds-net-nl-vps-2-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VDS.net</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>NL VPS-2 AMD EPYC VPS Amsterdam</h2><div class="loc">Amsterdam, Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (AMD EPYC)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4 RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB/mo @ up to 10 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.99/mo</span></div>
+<div class="promo"><span>Code <strong>LOWENDTALK</strong></span><button type="button" onclick="copyCode('LOWENDTALK',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://my.vds.net/store/vps/vps-2" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-lxc-nat-4g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-4G NAT VPS Vilnius</h2>
-<div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores (AMD Ryzen 9 5950X)</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>50 GB RAID 1 NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>4 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-lxc-nat-4g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-4G NAT VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores (AMD Ryzen 9 5950X)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">50 GB RAID 1 NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">4 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$2.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $2.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-lxc-nat-8g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-8G NAT VPS Vilnius</h2>
-<div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCores (AMD Ryzen 9 5950X)</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>90 GB RAID 1 NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>6 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-lxc-nat-8g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-8G NAT VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCores (AMD Ryzen 9 5950X)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">90 GB RAID 1 NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">6 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$5.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $5.49/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-lithuania/nat-8g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-kvm-nat-4g-vilnius-monthly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2>
-<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 KVM vCores (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4 ECC RAM</dd></div>
-<div><dt>Storage</dt><dd>30 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Vilnius, Lithuania</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-kvm-nat-4g-vilnius-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>KVM-NAT-4G NAT KVM VPS Vilnius</h2><div class="loc">Vilnius, Lithuania</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 KVM vCores (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4 ECC RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-kvm-lithuania/kvm-nat-4g-lt/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-lxc-nat-256-tampa-yearly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-256 NAT VPS Tampa</h2>
-<div class="price"><span class="amount">$5.50</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.46/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore (AMD EPYC 7742)</dd></div>
-<div><dt>RAM</dt><dd>256 MB RAM</dd></div>
-<div><dt>Storage</dt><dd>6 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>800 GB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, FL, US</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-256/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-lxc-nat-256-tampa-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-256 NAT VPS Tampa</h2><div class="loc">Tampa, FL, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore (AMD EPYC 7742)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">256 MB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">6 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">800 GB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$5.50</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.46/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-256/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-lxc-nat-1g-tampa-yearly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-1G NAT VPS Tampa</h2>
-<div class="price"><span class="amount">$11.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore (AMD EPYC 7742)</dd></div>
-<div><dt>RAM</dt><dd>1 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>20 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>1.5 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, FL, US</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-1g/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-lxc-nat-1g-tampa-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-1G NAT VPS Tampa</h2><div class="loc">Tampa, FL, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore (AMD EPYC 7742)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1.5 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$11.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-1g/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="natvps-lxc-nat-2g-tampa-yearly">
-<div class="card-top"><span class="provider">natvps.cc</span><time>2026-12-17</time></div>
-<h2>LXC-NAT-2G NAT VPS Tampa</h2>
-<div class="price"><span class="amount">$17.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores (AMD EPYC 7742)</dd></div>
-<div><dt>RAM</dt><dd>2 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>35 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>2.5 TB/mo @ 1 Gbps</dd></div>
-<div class="wide"><dt>Location</dt><dd>Tampa, FL, US</dd></div>
-</dl>
-
-<a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-2g/checkout" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="natvps-lxc-nat-2g-tampa-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">natvps.cc</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-17</time></div>
+<h2>LXC-NAT-2G NAT VPS Tampa</h2><div class="loc">Tampa, FL, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores (AMD EPYC 7742)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">35 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2.5 TB/mo @ 1 Gbps</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$17.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-2g/checkout" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="racknerd-4gb-kvm-north-america-yearly">
-<div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
-<h2>4GB KVM VPS in North America</h2>
-<div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>60 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>10 TB Monthly Transfer</dd></div>
-<div class="wide"><dt>Location</dt><dd>Multiple locations, North America</dd></div>
-</dl>
-
-<a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="racknerd-4gb-kvm-north-america-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">RackNerd</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-16</time></div>
+<h2>4GB KVM VPS in North America</h2><div class="loc">Multiple locations, North America</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">60 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">10 TB Monthly Transfer</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$59.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $5.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="racknerd-1gb-kvm-north-america-yearly">
-<div class="card-top"><span class="provider">RackNerd</span><time>2026-12-16</time></div>
-<h2>1GB KVM VPS in North America</h2>
-<div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU</dd></div>
-<div><dt>RAM</dt><dd>1 GB</dd></div>
-<div><dt>Storage</dt><dd>20 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>3 TB Monthly Transfer</dd></div>
-<div class="wide"><dt>Location</dt><dd>Multiple locations, North America</dd></div>
-</dl>
-
-<a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="racknerd-1gb-kvm-north-america-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">RackNerd</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-16</time></div>
+<h2>1GB KVM VPS in North America</h2><div class="loc">Multiple locations, North America</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">3 TB Monthly Transfer</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.racknerd.com/aff.php?aff=22930" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="xhosts-xmas-gold-16gb-monthly">
-<div class="card-top"><span class="provider">xHosts</span><time>2026-12-15</time></div>
-<h2>Xmas Gold Special 16GB VPS</h2>
-<div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4vCore - Gold CU</dd></div>
-<div><dt>RAM</dt><dd>16GB Ram</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD Storage</dd></div>
-<div><dt>Bandwidth</dt><dd>Unmetered Bandwidth @ 1G</dd></div>
-<div class="wide"><dt>Location</dt><dd>Maidenhead, United Kingdom</dd></div>
-</dl>
-
-<a class="cta" href="https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="xhosts-xmas-gold-16gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">xHosts</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Xmas Gold Special 16GB VPS</h2><div class="loc">Maidenhead, United Kingdom</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4vCore - Gold CU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">16GB Ram</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD Storage</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">Unmetered Bandwidth @ 1G</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$9.80</span><span class="cycle">/ monthly</span><span class="permo">≈ $9.80/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="cubepath-spot-2gb-monthly">
-<div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
-<h2>Spot VPS 2GB (hourly billed, monthly equiv.)</h2>
-<div class="price"><span class="amount">$3.12</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.12/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU</dd></div>
-<div><dt>RAM</dt><dd>2 GB</dd></div>
-<div><dt>Storage</dt><dd>40 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>3 TB (4 TB in Houston)</dd></div>
-<div class="wide"><dt>Location</dt><dd>Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</dd></div>
-</dl>
-
-<a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.nano.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="cubepath-spot-2gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CubePath</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Spot VPS 2GB (hourly billed, monthly equiv.)</h2><div class="loc">Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">40 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">3 TB (4 TB in Houston)</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.12</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.12/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.nano.spot" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="cubepath-spot-4gb-monthly">
-<div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
-<h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2>
-<div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</dd></div>
-</dl>
-
-<a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="cubepath-spot-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CubePath</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Spot VPS 4GB (hourly billed, monthly equiv.)</h2><div class="loc">Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.74</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.74/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.micro.spot" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="cubepath-spot-8gb-monthly">
-<div class="card-top"><span class="provider">CubePath</span><time>2026-12-15</time></div>
-<h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2>
-<div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU</dd></div>
-<div><dt>RAM</dt><dd>8 GB</dd></div>
-<div><dt>Storage</dt><dd>100 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>10 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</dd></div>
-</dl>
-
-<a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="cubepath-spot-8gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CubePath</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-15</time></div>
+<h2>Spot VPS 8GB (hourly billed, monthly equiv.)</h2><div class="loc">Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">10 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.58</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.58/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.cubepath.com/deploy/vps?plan=gp.starter.spot" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-nitro-1-epyc-2gb-yearly">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
-<h2>Nitro 1 EPYC KVM VPS 2GB (first year)</h2>
-<div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (AMD EPYC 75F3)</dd></div>
-<div><dt>RAM</dt><dd>2GB RAM</dd></div>
-<div><dt>Storage</dt><dd>30GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound per month, 1 Gbps port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles / New Jersey / Amsterdam</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-nitro-1-epyc-2gb-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-14</time></div>
+<h2>Nitro 1 EPYC KVM VPS 2GB (first year)</h2><div class="loc">Los Angeles / New Jersey / Amsterdam</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (AMD EPYC 75F3)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound per month, 1 Gbps port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$21.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.83/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="godlike-ultra-1-ryzen-2gb-yearly">
-<div class="card-top"><span class="provider">Godlike.Host</span><time>2026-12-14</time></div>
-<h2>Ultra 1 Ryzen KVM VPS 2GB (first year)</h2>
-<div class="price"><span class="amount">$26.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.25/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (AMD Ryzen 9 9950X3D)</dd></div>
-<div><dt>RAM</dt><dd>2GB RAM</dd></div>
-<div><dt>Storage</dt><dd>30GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>5 TB outbound per month, 1 Gbps port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Los Angeles / New Jersey / Amsterdam</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div>
-<a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="godlike-ultra-1-ryzen-2gb-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Godlike.Host</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-14</time></div>
+<h2>Ultra 1 Ryzen KVM VPS 2GB (first year)</h2><div class="loc">Los Angeles / New Jersey / Amsterdam</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (AMD Ryzen 9 9950X3D)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">5 TB outbound per month, 1 Gbps port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$26.99</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.25/mo</span></div>
+<div class="promo"><span>Code <strong>LEB50</strong></span><button type="button" onclick="copyCode('LEB50',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://godlike.host/leb-offer-vps/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-8gb-buffalo-monthly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 8GB Buffalo Monthly</h2>
-<div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>4 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>8GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>160GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-8gb-buffalo-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 8GB Buffalo Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">4 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">160GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$7.49</span><span class="cycle">/ monthly</span><span class="permo">≈ $7.49/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/13" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-4gb-buffalo-yearly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 4GB Buffalo Yearly</h2>
-<div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-4gb-buffalo-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Yearly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$40.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $3.33/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/19" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-1gb-ipv6-buffalo-yearly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 1GB IPv6 Only Buffalo</h2>
-<div class="price"><span class="amount">$10.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.83/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>1GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>30GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/16" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-1gb-ipv6-buffalo-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 1GB IPv6 Only Buffalo</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$10.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $0.83/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/16" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-1gb-ipv4-buffalo-yearly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 1GB IPv4 Buffalo</h2>
-<div class="price"><span class="amount">$15.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.25/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>1GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>30GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/17" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-1gb-ipv4-buffalo-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 1GB IPv4 Buffalo</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$15.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.25/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/17" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-2gb-buffalo-yearly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 2GB Buffalo</h2>
-<div class="price"><span class="amount">$25.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.08/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>2GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>60GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/18" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-2gb-buffalo-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 2GB Buffalo</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">60GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$25.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.08/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/18" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="centrixnodes-4gb-buffalo-monthly">
-<div class="card-top"><span class="provider">CentrixNodes</span><time>2026-12-13</time></div>
-<h2>KVM VPS 4GB Buffalo Monthly</h2>
-<div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU (Intel Xeon E5-2690 v4)</dd></div>
-<div><dt>RAM</dt><dd>4GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>100GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>30TB monthly bandwidth, 1Gbps shared port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-
-<a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="centrixnodes-4gb-buffalo-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">CentrixNodes</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-13</time></div>
+<h2>KVM VPS 4GB Buffalo Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU (Intel Xeon E5-2690 v4)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">30TB monthly bandwidth, 1Gbps shared port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.99</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.99/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://centrixnodes.net/let-deals/12" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="dedirock-2gb-vps-buffalo-ny-yearly">
-<div class="card-top"><span class="provider">DediRock</span><time>2026-12-12</time></div>
-<h2>2GB VPS in Buffalo or New York</h2>
-<div class="price"><span class="amount">$12.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.07/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore CPU</dd></div>
-<div><dt>RAM</dt><dd>2 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>30 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB monthly bandwidth, 1 Gbps network port</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo or New York, US</dd></div>
-</dl>
-
-<a class="cta" href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="dedirock-2gb-vps-buffalo-ny-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">DediRock</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>2GB VPS in Buffalo or New York</h2><div class="loc">Buffalo or New York, US</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore CPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB monthly bandwidth, 1 Gbps network port</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$12.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.07/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vpsnerds-cloud-starter-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Starter VPS</h2>
-<div class="price"><span class="amount">$18.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU</dd></div>
-<div><dt>RAM</dt><dd>1 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>25 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vpsnerds-cloud-starter-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Starter VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">25 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$18.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.50/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vpsnerds-cloud-duppa-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Duppa VPS</h2>
-<div class="price"><span class="amount">$21.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.75/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU</dd></div>
-<div><dt>RAM</dt><dd>2 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>80 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vpsnerds-cloud-duppa-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Duppa VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$21.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.75/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vpsnerds-cloud-giver-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Giver VPS</h2>
-<div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCPU</dd></div>
-<div><dt>RAM</dt><dd>4 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>100 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vpsnerds-cloud-giver-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Giver VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">100 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$26.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.17/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="vpsnerds-cloud-geek-yearly">
-<div class="card-top"><span class="provider">VPSNerds</span><time>2026-12-12</time></div>
-<h2>Christmas Cloud Geek VPS</h2>
-<div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>3 vCPU</dd></div>
-<div><dt>RAM</dt><dd>8 GB RAM</dd></div>
-<div><dt>Storage</dt><dd>256 GB RAID-10 SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>7 TB bandwidth</dd></div>
-<div class="wide"><dt>Location</dt><dd>33 locations</dd></div>
-</dl>
-
-<a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="vpsnerds-cloud-geek-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">VPSNerds</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-12</time></div>
+<h2>Christmas Cloud Geek VPS</h2><div class="loc">33 locations</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">3 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">8 GB RAM</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">256 GB RAID-10 SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">7 TB bandwidth</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$30.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.50/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://vpsnerds.com/christmas-specials/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="antihost-xeon-xxs-netherlands-yearly">
-<div class="card-top"><span class="provider">Antihost</span><time>2026-12-11</time></div>
-<h2>Xeon XXS KVM VPS Netherlands</h2>
-<div class="price"><span class="amount">$23.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.99/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 shared vCPU (Intel Xeon Platinum 8280L)</dd></div>
-<div><dt>RAM</dt><dd>1 GB DDR4 ECC</dd></div>
-<div><dt>Storage</dt><dd>20 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>1 Gbps port, unlimited traffic</dd></div>
-<div class="wide"><dt>Location</dt><dd>Netherlands</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>1XXXS20LET</strong></span><button type="button" onclick="copyCode('1XXXS20LET',this)">Copy</button></div>
-<a class="cta" href="https://antihost.com/lowendtalk-vps/" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="antihost-xeon-xxs-netherlands-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Antihost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-11</time></div>
+<h2>Xeon XXS KVM VPS Netherlands</h2><div class="loc">Netherlands</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 shared vCPU (Intel Xeon Platinum 8280L)</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB DDR4 ECC</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1 Gbps port, unlimited traffic</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$23.88</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.99/mo</span></div>
+<div class="promo"><span>Code <strong>1XXXS20LET</strong></span><button type="button" onclick="copyCode('1XXXS20LET',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://antihost.com/lowendtalk-vps/" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="inet-ws-kvm-vps-1-monthly">
-<div class="card-top"><span class="provider">INET.WS</span><time>2026-12-10</time></div>
-<h2>KVM VPS-1 Monthly</h2>
-<div class="price"><span class="amount">$3.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU</dd></div>
-<div><dt>RAM</dt><dd>2 GB ECC</dd></div>
-<div><dt>Storage</dt><dd>30 GB</dd></div>
-<div><dt>Bandwidth</dt><dd>10 TB / 20 TB monthly traffic, 500 Mbit/s</dd></div>
-<div class="wide"><dt>Location</dt><dd>14 locations in USA, CA and EU</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LL7X516MK2</strong></span><button type="button" onclick="copyCode('LL7X516MK2',this)">Copy</button></div>
-<a class="cta" href="https://inet.ws/manage/store/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="inet-ws-kvm-vps-1-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">INET.WS</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-10</time></div>
+<h2>KVM VPS-1 Monthly</h2><div class="loc">14 locations in USA, CA and EU</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2 GB ECC</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">30 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">10 TB / 20 TB monthly traffic, 500 Mbit/s</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.00/mo</span></div>
+<div class="promo"><span>Code <strong>LL7X516MK2</strong></span><button type="button" onclick="copyCode('LL7X516MK2',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://inet.ws/manage/store/vps" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="enderhost-ny-budget-kvm-4gb-monthly">
-<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
-<h2>NY Budget KVM VPS 4GB Monthly</h2>
-<div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="enderhost-ny-budget-kvm-4gb-monthly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">EnderHost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Monthly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores, Dual Intel Xeon E5-2699 v4</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$3.84</span><span class="cycle">/ monthly</span><span class="permo">≈ $3.84/mo</span></div>
+<div class="promo"><span>Code <strong>LETSPECIAL96</strong></span><button type="button" onclick="copyCode('LETSPECIAL96',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="enderhost-ny-budget-kvm-4gb-yearly">
-<div class="card-top"><span class="provider">EnderHost</span><time>2026-12-10</time></div>
-<h2>NY Budget KVM VPS 4GB Yearly</h2>
-<div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 vCores, Dual Intel Xeon E5-2699 v4</dd></div>
-<div><dt>RAM</dt><dd>4 GB</dd></div>
-<div><dt>Storage</dt><dd>80 GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>2 TB</dd></div>
-<div class="wide"><dt>Location</dt><dd>Buffalo, New York, USA</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div>
-<a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="enderhost-ny-budget-kvm-4gb-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">EnderHost</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-10</time></div>
+<h2>NY Budget KVM VPS 4GB Yearly</h2><div class="loc">Buffalo, New York, USA</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 vCores, Dual Intel Xeon E5-2699 v4</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">80 GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">2 TB</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$30.60</span><span class="cycle">/ yearly</span><span class="permo">≈ $2.55/mo</span></div>
+<div class="promo"><span>Code <strong>BFSpecial75</strong></span><button type="button" onclick="copyCode('BFSpecial75',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="fourplex-nyc-ryzen-vps-m-2gb">
-<div class="card-top"><span class="provider">Fourplex</span><time>2026-12-08</time></div>
-<h2>NYC Ryzen 9000 VPS M 2GB</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>2 AMD Ryzen 9900X cores</dd></div>
-<div><dt>RAM</dt><dd>2GB</dd></div>
-<div><dt>Storage</dt><dd>20GB NVMe</dd></div>
-<div><dt>Bandwidth</dt><dd>Unmetered</dd></div>
-<div class="wide"><dt>Location</dt><dd>NYC</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>CODE_C4a</strong></span><button type="button" onclick="copyCode('CODE_C4a',this)">Copy</button></div>
-<a class="cta" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="fourplex-nyc-ryzen-vps-m-2gb">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Fourplex</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-08</time></div>
+<h2>NYC Ryzen 9000 VPS M 2GB</h2><div class="loc">NYC</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">2 AMD Ryzen 9900X cores</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">2GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">20GB NVMe</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">Unmetered</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+<div class="promo"><span>Code <strong>CODE_C4a</strong></span><button type="button" onclick="copyCode('CODE_C4a',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="datascale-nano-epyc-seoul-1gb">
-<div class="card-top"><span class="provider">Datascale</span><time>2026-12-03</time></div>
-<h2>Nano EPYC KVM VPS Seoul 1GB</h2>
-<div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCPU AMD EPYC</dd></div>
-<div><dt>RAM</dt><dd>1 GB</dd></div>
-<div><dt>Storage</dt><dd>25 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>500 GB traffic</dd></div>
-<div class="wide"><dt>Location</dt><dd>Seoul, South Korea</dd></div>
-</dl>
-
-<a class="cta" href="https://console.datascale.kr/signup" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="datascale-nano-epyc-seoul-1gb">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Datascale</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-03</time></div>
+<h2>Nano EPYC KVM VPS Seoul 1GB</h2><div class="loc">Seoul, South Korea</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCPU AMD EPYC</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">25 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">500 GB traffic</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$4.00</span><span class="cycle">/ monthly</span><span class="permo">≈ $4.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://console.datascale.kr/signup" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="servitro-epyc-1gb-frankfurt-yearly">
-<div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
-<h2>EPYC $1 Server Frankfurt 1GB</h2>
-<div class="price"><span class="amount">$12.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore</dd></div>
-<div><dt>RAM</dt><dd>1 GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>10 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>1 TB Traffic</dd></div>
-<div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
-</dl>
-
-<a class="cta" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="servitro-epyc-1gb-frankfurt-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Servitro</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-02</time></div>
+<h2>EPYC $1 Server Frankfurt 1GB</h2><div class="loc">Frankfurt, Germany</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">1 GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">10 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1 TB Traffic</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$12.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.00/mo</span></div>
+</div>
+<div class="cell buy-cell"><a class="cta" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
-<article class="card" id="servitro-virtual1-epyc-4gb-frankfurt-yearly">
-<div class="card-top"><span class="provider">Servitro</span><time>2026-12-02</time></div>
-<h2>Virtual-1 EPYC Frankfurt 4GB</h2>
-<div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
-<dl class="specs">
-<div><dt>CPU</dt><dd>1 vCore AMD EPYC 7443P</dd></div>
-<div><dt>RAM</dt><dd>4 GB DDR4</dd></div>
-<div><dt>Storage</dt><dd>25 GB SSD</dd></div>
-<div><dt>Bandwidth</dt><dd>1 TB Traffic</dd></div>
-<div class="wide"><dt>Location</dt><dd>Frankfurt, Germany</dd></div>
-</dl>
-<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div>
-<a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">View deal →</a>
+<article class="card deal-row" id="servitro-virtual1-epyc-4gb-frankfurt-yearly">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">Servitro</span><span class="badge"><span class="dot"></span>In stock</span><time>2026-12-02</time></div>
+<h2>Virtual-1 EPYC Frankfurt 4GB</h2><div class="loc">Frankfurt, Germany</div></div>
+<div class="cell spec-cell"><span class="spec-label">CPU</span><span class="spec-value">1 vCore AMD EPYC 7443P</span></div>
+<div class="cell spec-cell"><span class="spec-label">RAM</span><span class="spec-value">4 GB DDR4</span></div>
+<div class="cell spec-cell"><span class="spec-label">Storage</span><span class="spec-value">25 GB SSD</span></div>
+<div class="cell spec-cell"><span class="spec-label">Bandwidth</span><span class="spec-value">1 TB Traffic</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$20.00</span><span class="cycle">/ yearly</span><span class="permo">≈ $1.67/mo</span></div>
+<div class="promo"><span>Code <strong>S8KQX51KF6</strong></span><button type="button" onclick="copyCode('S8KQX51KF6',this)">Copy</button></div></div>
+<div class="cell buy-cell"><a class="cta" href="https://my.servitro.com/store/virtual-servers/virtual-1" target="_blank" rel="noopener noreferrer sponsored">Buy →</a></div>
 </article>
 </div>
 </main>
@@ -1122,7 +938,7 @@ const I18N = {
     sources:'Sources: LowEndBox · LowEndTalk',
     premiumTitle:'⭐ Premium picks — bigger servers, still cheap', premiumSub:'4GB+ RAM machines that punch above their price. Same daily checks, higher tier.', allTitle:'All budget deals',
     showing:n=>`Showing ${n} active deal${n===1?'':'s'}`, empty:'No matching deals. Try a different search.',
-    viewDeal:'View deal →', code:'Code', copy:'Copy', copied:'Copied!',
+    viewDeal:'Buy →', buy:'Buy', plan:'Plan / Provider', price:'Price', active:'In stock', lastChecked:'Last checked', code:'Code', copy:'Copy', copied:'Copied!',
     cpu:'CPU', ram:'RAM', storage:'Storage', bandwidth:'Bandwidth', location:'Location',
     perMo:v=>`≈ $${v}/mo`, cycle:c=>'/ '+c.toLowerCase(), langBtn:'🌐 中文'},
   zh: {updated:'更新于', tagline:'每日低价 VPS 与服务器追踪', eyebrow:'精选优惠 · 每日更新',
@@ -1136,7 +952,7 @@ const I18N = {
     sources:'来源：LowEndBox · LowEndTalk',
     premiumTitle:'⭐ 高配精选 — 更强的服务器，依然便宜', premiumSub:'4GB 以上内存的高配机器，性能远超价格。同样每日核查，更高一档。', allTitle:'全部低价优惠',
     showing:n=>`共 ${n} 条在售优惠`, empty:'没有匹配的优惠，换个关键词试试。',
-    viewDeal:'查看优惠 →', code:'优惠码', copy:'复制', copied:'已复制!',
+    viewDeal:'购买 →', buy:'购买', plan:'方案 / 商家', price:'价格', active:'有货', lastChecked:'最后核查', code:'优惠码', copy:'复制', copied:'已复制!',
     cpu:'CPU', ram:'内存', storage:'硬盘', bandwidth:'流量', location:'机房位置',
     perMo:v=>`≈ $${v}/月`, cycle:c=>'/ '+(c==='Yearly'?'年付':'月付'), langBtn:'🌐 EN'}
 };
@@ -1172,26 +988,30 @@ function fallbackCopy(code, done){
     const ta = document.createElement('textarea');
     ta.value = code; ta.style.position = 'fixed'; ta.style.opacity = '0';
     document.body.appendChild(ta); ta.select();
-    document.execCommand('copy'); document.body.removeChild(ta); done();
-  } catch(e){}
+    const copied = typeof document.execCommand === 'function' && document.execCommand('copy');
+    document.body.removeChild(ta);
+    if (copied) done(); else if (window.prompt) { window.prompt(T().code, code); done(); }
+  } catch(e){ try { if (window.prompt) { window.prompt(T().code, code); done(); } } catch(e2){} }
 }
 function cardHtml(d, idPrefix){
   const cardId = escapeHtml((idPrefix || '') + (d.id || ''));
   const hasPromo = d.promo_code && d.promo_code !== 'N/A';
-  return `<article class="card" id="${cardId}">
-<div class="card-top"><span class="provider">${escapeHtml(d.provider)}</span><time>${escapeHtml(d.source_date)}</time></div>
-<h2>${escapeHtml(d.title)}</h2>
-<div class="price"><span class="amount">$${Number(d.price_usd).toFixed(2)}</span><span class="cycle">${T().cycle(d.billing_cycle)}</span><span class="permo">${T().perMo(perMonth(d).toFixed(2))}</span></div>
-<dl class="specs">
-<div><dt>${T().cpu}</dt><dd>${escapeHtml(d.cpu)}</dd></div>
-<div><dt>${T().ram}</dt><dd>${escapeHtml(d.ram)}</dd></div>
-<div><dt>${T().storage}</dt><dd>${escapeHtml(d.storage)}</dd></div>
-<div><dt>${T().bandwidth}</dt><dd>${escapeHtml(d.bandwidth)}</dd></div>
-<div class="wide"><dt>${T().location}</dt><dd>${escapeHtml(d.location)}</dd></div>
-</dl>
-${hasPromo ? `<div class="promo"><span>${T().code} <strong>${escapeHtml(d.promo_code)}</strong></span><button type="button" onclick="copyCode('${escapeHtml(d.promo_code)}',this)">${T().copy}</button></div>` : ''}
-<a class="cta" href="${escapeHtml(d.deal_url)}" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a>
+  const promoAttr = hasPromo ? escapeHtml(d.promo_code).replace(/'/g, '&#39;') : '';
+  return `<article class="card deal-row" id="${cardId}">
+<div class="cell plan-cell"><div class="plan-top"><span class="provider">${escapeHtml(d.provider)}</span><span class="badge"><span class="dot"></span>${T().active}</span><time>${escapeHtml(d.source_date)}</time></div>
+<h2>${escapeHtml(d.title)}</h2><div class="loc">${escapeHtml(d.location)}</div></div>
+<div class="cell spec-cell"><span class="spec-label">${T().cpu}</span><span class="spec-value">${escapeHtml(d.cpu)}</span></div>
+<div class="cell spec-cell"><span class="spec-label">${T().ram}</span><span class="spec-value">${escapeHtml(d.ram)}</span></div>
+<div class="cell spec-cell"><span class="spec-label">${T().storage}</span><span class="spec-value">${escapeHtml(d.storage)}</span></div>
+<div class="cell spec-cell"><span class="spec-label">${T().bandwidth}</span><span class="spec-value">${escapeHtml(d.bandwidth)}</span></div>
+<div class="cell price-cell"><div class="price"><span class="amount">$${Number(d.price_usd).toFixed(2)}</span><span class="cycle">${T().cycle(d.billing_cycle)}</span><span class="permo">${T().perMo(perMonth(d).toFixed(2))}</span></div>
+${hasPromo ? `<div class="promo"><span>${T().code} <strong>${escapeHtml(d.promo_code)}</strong></span><button type="button" onclick="copyCode('${promoAttr}',this)">${T().copy}</button></div>` : ''}</div>
+<div class="cell buy-cell"><a class="cta" href="${escapeHtml(d.deal_url)}" target="_blank" rel="noopener noreferrer sponsored">${T().viewDeal}</a></div>
 </article>`;
+}
+function syncUpdated(){
+  const u = $('updatedAt'), u2 = $('updatedAt2');
+  if (u && u2) u2.textContent = u.textContent;
 }
 function renderDeals(){
   const q = $('searchInput').value.trim().toLowerCase();
@@ -1212,6 +1032,10 @@ function renderDeals(){
   const prem = allDeals.filter(d => { const m = String(d.ram).match(/([\d.]+)\s*GB/i); return m && parseFloat(m[1]) >= 4; })
     .sort((a, b) => perMonth(a) - perMonth(b));
   $('premiumGrid').innerHTML = prem.map(d => cardHtml(d, 'premium-')).join('');
+  const pc = $('premiumCount'), ac = $('allCount');
+  if (pc) pc.textContent = prem.length;
+  if (ac) ac.textContent = allDeals.length;
+  syncUpdated();
 }
 async function loadDeals(){
   try {
@@ -1219,6 +1043,7 @@ async function loadDeals(){
     if (!res.ok) throw new Error('load failed');
     const data = await res.json();
     $('updatedAt').textContent = data.updated_at || 'Today';
+    syncUpdated();
     allDeals = Array.isArray(data.deals) ? data.deals : [];
     if (allDeals.length) {
       $('statDeals').textContent = allDeals.length;
