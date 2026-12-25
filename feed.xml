@@ -6,7 +6,35 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #5 EPYC KVM VPS 8GB Amsterdam (EUR 49/yr) — $56.60/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=68&amp;promocode=CH26-EPYC49</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-epyc-8gb-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 3 vCPU - AMD EPYC 7452 · RAM: 8 GB · Storage: 100 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-EPYC49</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #4 EPYC KVM VPS 4GB Amsterdam (EUR 29/yr) — $33.50/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=66&amp;promocode=CH26-EPYC29</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-epyc-4gb-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - AMD EPYC 7452 · RAM: 4 GB · Storage: 75 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-EPYC29</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #1 Xeon Gold KVM VPS 4GB Amsterdam (EUR 29/yr) — $33.50/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=64&amp;promocode=CH26-XEON29</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-xeon-4gb-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - Intel Xeon Gold 6126 · RAM: 4 GB · Storage: 50 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-XEON29</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #3 KVM VPS 2GB Amsterdam (EUR 19/yr) — $21.95/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=67&amp;promocode=CH26-EPYC19</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-epyc-2gb-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - AMD EPYC 7452 · RAM: 2 GB · Storage: 35 GB NVMe RAID10 · Bandwidth: 5 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-EPYC19</description>
+    </item>
     <item>
       <title>ZAP-Hosting ZAP Spark KVM VPS 4GB Eygelshoven (EUR 5.79/30 days) — $6.69/month</title>
       <link>https://zap-hosting.com/en/shop/vserver?price=cmzapxvpsprice_spark_dev&amp;interval=30</link>
@@ -328,34 +356,6 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-2gb-buffalo-yearly</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>CPU: 2 vCPU (Intel Xeon E5-2690 v4) · RAM: 2GB DDR4 · Storage: 60GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>VPSNerds Christmas Cloud Giver VPS — $26.00/year</title>
-      <link>https://vpsnerds.com/christmas-specials/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#vpsnerds-cloud-giver-yearly</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU · RAM: 4 GB RAM · Storage: 100 GB RAID-10 SSD · Bandwidth: 7 TB bandwidth · Location: 33 locations</description>
-    </item>
-    <item>
-      <title>VPSNerds Christmas Cloud Geek VPS — $30.00/year</title>
-      <link>https://vpsnerds.com/christmas-specials/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#vpsnerds-cloud-geek-yearly</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 3 vCPU · RAM: 8 GB RAM · Storage: 256 GB RAID-10 SSD · Bandwidth: 7 TB bandwidth · Location: 33 locations</description>
-    </item>
-    <item>
-      <title>DediRock 2GB VPS in Buffalo or New York — $12.88/year</title>
-      <link>https://lowendbox.com/blog/hey-guys-keep-this-quiet-dedirock-forgot-black-friday-is-over-get-a-2gb-vps-for-only-12-88-year/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#dedirock-2gb-vps-buffalo-ny-yearly</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCore CPU · RAM: 2 GB RAM · Storage: 30 GB SSD · Bandwidth: 2 TB monthly bandwidth, 1 Gbps network port · Location: Buffalo or New York, US</description>
-    </item>
-    <item>
-      <title>VPSNerds Christmas Cloud Starter VPS — $18.00/year</title>
-      <link>https://vpsnerds.com/christmas-specials/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#vpsnerds-cloud-starter-yearly</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU · RAM: 1 GB RAM · Storage: 25 GB RAID-10 SSD · Bandwidth: 7 TB bandwidth · Location: 33 locations</description>
     </item>
   </channel>
 </rss>
