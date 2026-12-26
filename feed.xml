@@ -6,7 +6,91 @@
     <atom:link href="https://vps-deals.co3861255.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily updated list of cheap VPS deals, budget cloud servers, and hosting promotions worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #2 Xeon Gold KVM VPS 16GB Amsterdam (EUR 65/yr) — $69.58/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=65&amp;promocode=CH26-XEON65</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-xeon-16gb-yearly</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - Intel Xeon Gold 6126 · RAM: 16 GB · Storage: 60 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-XEON65</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #8 Storage KVM VPS 4GB 200GB Amsterdam (EUR 39/yr) — $41.75/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=71&amp;promocode=CH26-STORAGE39</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-storage-4gb-yearly</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - AMD EPYC 7763 · RAM: 4 GB · Storage: 200 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-STORAGE39</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #7 Storage KVM VPS 2GB 150GB Amsterdam (EUR 29/yr) — $31.04/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=70&amp;promocode=CH26-STORAGE29</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-storage-2gb-yearly</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU - AMD EPYC 7763 · RAM: 2 GB · Storage: 150 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-STORAGE29</description>
+    </item>
+    <item>
+      <title>NaranjaTech Christmas Flash Sale #6 Storage KVM VPS 1GB 100GB Amsterdam (EUR 19/yr) — $20.34/year</title>
+      <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=69&amp;promocode=CH26-STORAGE19</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-storage-1gb-yearly</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU - AMD EPYC 7763 · RAM: 1 GB · Storage: 100 GB NVMe RAID10 · Bandwidth: 5 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-STORAGE19</description>
+    </item>
+    <item>
+      <title>EnderHost Christmas Budget KVM VPS 8GB Buffalo NY — $58.75/year</title>
+      <link>https://enderhost.co/vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#enderhost-christmas-8gb-buffalo-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 3 vCores - Dual Intel Xeon E5-2699 v4 · RAM: 8 GB · Storage: 80 GB NVMe · Bandwidth: 4 TB · Location: Buffalo, New York, USA · Promo code: LETCHRISTMAS26</description>
+    </item>
+    <item>
+      <title>EnderHost Christmas Budget KVM VPS 6GB Buffalo NY — $44.06/year</title>
+      <link>https://enderhost.co/vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#enderhost-christmas-6gb-buffalo-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCores - Dual Intel Xeon E5-2699 v4 · RAM: 6 GB · Storage: 60 GB NVMe · Bandwidth: 3 TB · Location: Buffalo, New York, USA · Promo code: LETCHRISTMAS26</description>
+    </item>
+    <item>
+      <title>EnderHost Christmas Budget KVM VPS 4GB Buffalo NY — $29.38/year</title>
+      <link>https://enderhost.co/vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#enderhost-christmas-4gb-buffalo-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCores - Dual Intel Xeon E5-2699 v4 · RAM: 4 GB · Storage: 40 GB NVMe · Bandwidth: 2 TB · Location: Buffalo, New York, USA · Promo code: LETCHRISTMAS26</description>
+    </item>
+    <item>
+      <title>SKRIME RYZEN 4G DDR5 KVM VPS Eygelshoven (EUR 6.74/mo, 25% off) — $7.21/month</title>
+      <link>https://skrime.eu/order/server/019c5427-897c-877f-ba39-5b3f6592070e</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#skrime-ryzen-ddr5-4g-eygelshoven-monthly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 cores - AMD Ryzen 9950X · RAM: 4 GB DDR5 · Storage: 50 GB NVMe RAID 1 · Bandwidth: Unmetered, 10 Gbps shared port · Location: Eygelshoven, Netherlands</description>
+    </item>
+    <item>
+      <title>SKRIME RYZEN 4G DDR4 KVM VPS Eygelshoven (EUR 5.24/mo, 25% off) — $5.61/month</title>
+      <link>https://skrime.eu/order/server/01963658-9d33-8994-9c27-211d1075a360</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#skrime-ryzen-ddr4-4g-eygelshoven-monthly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 cores - AMD Ryzen 5950X/5900X · RAM: 4 GB DDR4 · Storage: 50 GB NVMe RAID 1 · Bandwidth: Unmetered, 10 Gbps shared port · Location: Eygelshoven, Netherlands</description>
+    </item>
+    <item>
+      <title>HostSailor LIEUTENANT EPYC NVMe VPS 6GB Netherlands (80% off first year) — $55.18/year</title>
+      <link>https://hostsailor.com/kvm-vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostsailor-lieutenant-epyc-6gb-netherlands-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 6 cores - Dual AMD EPYC 9534 · RAM: 6 GB · Storage: 120 GB RAID10 NVMe · Bandwidth: 6 TB, 1 Gbps · Location: Netherlands · Promo code: CELEBRATE80</description>
+    </item>
+    <item>
+      <title>HostSailor SEAMAN EPYC NVMe VPS 4GB Netherlands (80% off first year) — $38.38/year</title>
+      <link>https://hostsailor.com/kvm-vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostsailor-seaman-epyc-4gb-netherlands-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 4 cores - Dual AMD EPYC 9534 · RAM: 4 GB · Storage: 80 GB RAID10 NVMe · Bandwidth: 4 TB, 1 Gbps · Location: Netherlands · Promo code: CELEBRATE80</description>
+    </item>
+    <item>
+      <title>INET.WS KVM VPS-2 4GB ECC, 14 locations (25% off 3 months) — $6.00/month</title>
+      <link>https://inet.ws/manage/store/vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#inetws-vps2-4gb-monthly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 vCPU · RAM: 4 GB ECC · Storage: 60 GB · Bandwidth: 10 TB / 20 TB monthly traffic, 500 Mbit/s port · Location: USA/Canada/Europe (14 locations) · Promo code: LL7X516MK2</description>
+    </item>
     <item>
       <title>NaranjaTech Christmas Flash Sale #5 EPYC KVM VPS 8GB Amsterdam (EUR 49/yr) — $56.60/year</title>
       <link>https://clients.naranja.tech/cart.php?a=add&amp;pid=68&amp;promocode=CH26-EPYC49</link>
@@ -27,6 +111,27 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#naranjatech-christmas-xeon-4gb-yearly</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <description>CPU: 2 vCPU - Intel Xeon Gold 6126 · RAM: 4 GB · Storage: 50 GB NVMe RAID10 · Bandwidth: 10 TB/month, 1 Gbps port · Location: Amsterdam, Netherlands · Promo code: CH26-XEON29</description>
+    </item>
+    <item>
+      <title>HostSailor SAILOR EPYC NVMe VPS 2GB Netherlands (80% off first year) — $21.58/year</title>
+      <link>https://hostsailor.com/kvm-vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostsailor-sailor-epyc-2gb-netherlands-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 2 cores - Dual AMD EPYC 9534 · RAM: 2 GB · Storage: 50 GB RAID10 NVMe · Bandwidth: 2 TB, 1 Gbps · Location: Netherlands · Promo code: CELEBRATE80</description>
+    </item>
+    <item>
+      <title>HostSailor MINISAILOR EPYC NVMe VPS 1GB Netherlands (80% off first year) — $11.98/year</title>
+      <link>https://hostsailor.com/kvm-vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#hostsailor-minisailor-epyc-1gb-netherlands-yearly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 core - Dual AMD EPYC 9534 · RAM: 1 GB · Storage: 30 GB RAID10 NVMe · Bandwidth: 1 TB, 1 Gbps · Location: Netherlands · Promo code: CELEBRATE80</description>
+    </item>
+    <item>
+      <title>INET.WS KVM VPS-1 2GB ECC, 14 locations (25% off 3 months) — $3.00/month</title>
+      <link>https://inet.ws/manage/store/vps</link>
+      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#inetws-vps1-2gb-monthly</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>CPU: 1 vCPU · RAM: 2 GB ECC · Storage: 30 GB · Bandwidth: 10 TB / 20 TB monthly traffic, 500 Mbit/s port · Location: USA/Canada/Europe (14 locations) · Promo code: LL7X516MK2</description>
     </item>
     <item>
       <title>NaranjaTech Christmas Flash Sale #3 KVM VPS 2GB Amsterdam (EUR 19/yr) — $21.95/year</title>
@@ -251,111 +356,6 @@
       <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#natvps-lxc-nat-1g-tampa-yearly</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>CPU: 1 vCore (AMD EPYC 7742) · RAM: 1 GB RAM · Storage: 20 GB NVMe · Bandwidth: 1.5 TB/mo @ 1 Gbps · Location: Tampa, FL, US</description>
-    </item>
-    <item>
-      <title>natvps.cc LXC-NAT-2G NAT VPS Tampa — $17.99/year</title>
-      <link>https://my.natvps.cc/products/nat-lxc-usa-tampa/nat-2g/checkout</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#natvps-lxc-nat-2g-tampa-yearly</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCores (AMD EPYC 7742) · RAM: 2 GB RAM · Storage: 35 GB NVMe · Bandwidth: 2.5 TB/mo @ 1 Gbps · Location: Tampa, FL, US</description>
-    </item>
-    <item>
-      <title>RackNerd 4GB KVM VPS in North America — $59.99/year</title>
-      <link>https://my.racknerd.com/aff.php?aff=22930</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#racknerd-4gb-kvm-north-america-yearly</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 4 vCPU · RAM: 4 GB · Storage: 60 GB SSD · Bandwidth: 10 TB Monthly Transfer · Location: Multiple locations, North America</description>
-    </item>
-    <item>
-      <title>RackNerd 1GB KVM VPS in North America — $21.99/year</title>
-      <link>https://my.racknerd.com/aff.php?aff=22930</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#racknerd-1gb-kvm-north-america-yearly</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU · RAM: 1 GB · Storage: 20 GB SSD · Bandwidth: 3 TB Monthly Transfer · Location: Multiple locations, North America</description>
-    </item>
-    <item>
-      <title>xHosts Xmas Gold Special 16GB VPS — $9.80/month</title>
-      <link>https://my.xhosts.uk/?cmd=cart&amp;action=add&amp;id=967</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#xhosts-xmas-gold-16gb-monthly</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 4vCore - Gold CU · RAM: 16GB Ram · Storage: 100GB SSD Storage · Bandwidth: Unmetered Bandwidth @ 1G · Location: Maidenhead, United Kingdom</description>
-    </item>
-    <item>
-      <title>CubePath Spot VPS 4GB (hourly billed, monthly equiv.) — $4.74/month</title>
-      <link>https://my.cubepath.com/deploy/vps?plan=gp.micro.spot</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#cubepath-spot-4gb-monthly</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU · RAM: 4 GB · Storage: 80 GB NVMe · Bandwidth: 5 TB · Location: Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</description>
-    </item>
-    <item>
-      <title>CubePath Spot VPS 8GB (hourly billed, monthly equiv.) — $7.58/month</title>
-      <link>https://my.cubepath.com/deploy/vps?plan=gp.starter.spot</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#cubepath-spot-8gb-monthly</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 4 vCPU · RAM: 8 GB · Storage: 100 GB NVMe · Bandwidth: 10 TB · Location: Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</description>
-    </item>
-    <item>
-      <title>CubePath Spot VPS 2GB (hourly billed, monthly equiv.) — $3.12/month</title>
-      <link>https://my.cubepath.com/deploy/vps?plan=gp.nano.spot</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#cubepath-spot-2gb-monthly</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU · RAM: 2 GB · Storage: 40 GB NVMe · Bandwidth: 3 TB (4 TB in Houston) · Location: Barcelona, Spain / Houston, Texas / Miami, Florida / Ashburn, Virginia</description>
-    </item>
-    <item>
-      <title>Godlike.Host Nitro 1 EPYC KVM VPS 2GB (first year) — $21.99/year</title>
-      <link>https://godlike.host/leb-offer-vps/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-nitro-1-epyc-2gb-yearly</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU (AMD EPYC 75F3) · RAM: 2GB RAM · Storage: 30GB NVMe · Bandwidth: 5 TB outbound per month, 1 Gbps port · Location: Los Angeles / New Jersey / Amsterdam · Promo code: LEB50</description>
-    </item>
-    <item>
-      <title>Godlike.Host Ultra 1 Ryzen KVM VPS 2GB (first year) — $26.99/year</title>
-      <link>https://godlike.host/leb-offer-vps/</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#godlike-ultra-1-ryzen-2gb-yearly</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU (AMD Ryzen 9 9950X3D) · RAM: 2GB RAM · Storage: 30GB NVMe · Bandwidth: 5 TB outbound per month, 1 Gbps port · Location: Los Angeles / New Jersey / Amsterdam · Promo code: LEB50</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 8GB Buffalo Monthly — $7.49/month</title>
-      <link>https://centrixnodes.net/let-deals/13</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-8gb-buffalo-monthly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 4 vCPU (Intel Xeon E5-2690 v4) · RAM: 8GB DDR4 · Storage: 160GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 4GB Buffalo Yearly — $40.00/year</title>
-      <link>https://centrixnodes.net/let-deals/19</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-4gb-buffalo-yearly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 3 vCPU (Intel Xeon E5-2690 v4) · RAM: 4GB DDR4 · Storage: 100GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 4GB Buffalo Monthly — $3.99/month</title>
-      <link>https://centrixnodes.net/let-deals/12</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-4gb-buffalo-monthly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 3 vCPU (Intel Xeon E5-2690 v4) · RAM: 4GB DDR4 · Storage: 100GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 1GB IPv6 Only Buffalo — $10.00/year</title>
-      <link>https://centrixnodes.net/let-deals/16</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-1gb-ipv6-buffalo-yearly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU (Intel Xeon E5-2690 v4) · RAM: 1GB DDR4 · Storage: 30GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 1GB IPv4 Buffalo — $15.00/year</title>
-      <link>https://centrixnodes.net/let-deals/17</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-1gb-ipv4-buffalo-yearly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 1 vCPU (Intel Xeon E5-2690 v4) · RAM: 1GB DDR4 · Storage: 30GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
-    </item>
-    <item>
-      <title>CentrixNodes KVM VPS 2GB Buffalo — $25.00/year</title>
-      <link>https://centrixnodes.net/let-deals/18</link>
-      <guid isPermaLink="false">https://vps-deals.co3861255.workers.dev/#centrixnodes-2gb-buffalo-yearly</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>CPU: 2 vCPU (Intel Xeon E5-2690 v4) · RAM: 2GB DDR4 · Storage: 60GB SSD · Bandwidth: 30TB monthly bandwidth, 1Gbps shared port · Location: Buffalo, New York, USA</description>
     </item>
   </channel>
 </rss>
